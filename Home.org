@@ -1,10 +1,11 @@
-Welcome to the countersheetsextension wiki! Here you will find some documentation describing
-how to use the extension. In general the artifacts created by the extension are refered
+Welcome to the countersheetsextension wiki!
+ In general the artifacts created by the extension are refered
 to as countersheets, consisting of counters. But of course they could also be sheets of
-cards or any other things you want to make. Some documents will be for some more specific
+cards or any other things that a mail merger could be used for.
+Some documents will be for some more specific
 use and call them something other than counters.
 
-You probably want to start with the [[Install][Installation Instructions]]. Then there are a few
+A good place to start is probably the [[Install][Installation Instructions]]. Then there are a few
 [[Tutorials]] and then some [[Topics.org][Documents on Specific Topics]]
 to learn about all (or most of) the things the extension can do.
 

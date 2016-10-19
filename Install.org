@@ -1,29 +1,26 @@
-There is no installer for the countersheetsextension. You need
-to manually copy two files.
+There is no installer for the countersheetsextension. Two
+files must be manually copied.
 
 Get the latest version (zip) here:
 [[https://github.com/lifelike/countersheetsextension/releases]]
 
-Unzip it somewhere. The zip contains examples that you
-might want to refer to later, so you probably want to choose
-some place on your hard disk where you can easily find
-them again.
+Unzip it somewhere. The zip contains examples that are
+used in the [[Tutorials]], so it is good to keep the
+unzipped contents where they are easy to find.
 
 Copy the files *countersheets.py* and *countersheets.inx*
-to the Inkscape extensions folder. If you have no idea
-where that folder is, search your hard disk for *inkex.py*.
-Where that file is, that is where you want to put the
-two files for the extension.
+to the Inkscape extensions folder. The correct
+location can be found by searching locally for *inkex.py*.
+Where that file is, that is where the two files
+from the extension should go.
 
 Then start Inkscape, or restart it if it was already
 running.
 
-Now you should find *Create Countersheet* in the
-*Boardgames* submenu of the *Extensions* menu.
+Now *Create Countersheet* should appear in the
+*Boardgames* submenu of the *Extensions* menu
+in Inkscape.
 
-At this point you probably want to start going through
-the [[Beginner Tutorials][Tutorials for Beginners]] to verify that things
-are working as they should and to learn how to use
-the extension.
+Everything should be ready for the [[Tutorials]] now.
 
 FIXME: images

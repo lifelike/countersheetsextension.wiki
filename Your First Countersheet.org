@@ -5,13 +5,14 @@ small included examples.
 FIXME: images
 
 Begin by opening the *counters.svg* file in the
-*examples* folder. It's whereever you unzipped
-the countersheetsextension you downloaded.
+*examples* folder. It's whereever the downloaded
+zip was unzipped.
 
 Now run the extension in the *Extensions*
 menu in the *Boardgames* submenu. The extension
 is called *Create Countersheet* in the menu.
-You should see a dialog with some options.
+A dialog window with some options should
+appear.
 
 FIXME: image of dialog
 
@@ -20,40 +21,37 @@ the name of the *Data File (CSV)*. The data
 in that file is used by the extension to know
 what counters (or cards etc) to generate.
 The SVG file contains the _templates_ describing
-what the counters look like, but you can modify
-text and attributes (colors etc) from columns
-in the data file.
+what the counters look like, but text
+and attributes (colors etc) can also be
+modified from data in the CSV file.
 
 A CSV file is a plain text file of _Comma Separated Values_ that can be exported
-from most or all spreadsheet applications or you can just use
-any text editor if you prefer. For the purpose of this tutorial though
+from most or all spreadsheet applications or plain text editors.
+For the purpose of this tutorial though
 the file *counters.csv* to use already exists right there in the
 same folder with *counters.svg*. See?
 
-To run the extension you need to put the full (_absolute_) filename
-of the data file in the dialog text entry field. For instance
+To run the extension the full (_absolute_) filename
+of the data file is needed in the dialog text entry field. For instance
 on my computer for my file I need to type in
 */home/pelle/Documents/countersheetsextension-2.0pre4/counters.csv*.
 On a Windows machine the name will probably begin with *C:*.
+
+The other values are less important. They can be left set to
+their default values for now.
 
 Then click OK to generate the counters!
 
 If the file can not be found the extension will fail, but also
 show an error message describing where it searched. It will look
-in some default paths on your computer. You should for instance
-be able to copy counters.csv to your user Documents folder and just
-put *counters.csv* in the dialog (no full path needed). Or you
-can look at the listed paths to get a good idea what that
-absolute filename needs to look like.
+in some default paths. This can help in figuring out how
+to get the full path correct.
 
-Once you have figured out how to get the extension to run
-you should be rewarded by Inkscape rendering a row
-of very plain counters on the page. Not very exciting,
-but it confirms that everything is installed and works
-as it should, and that the absolute filename was
-entered correctly. Other [[Tutorials]] will build upon
-this one by explaining how to modify the SVG and/or
-CSV file to create more interesting countersheets.
+Once the extension runs without errors it should produce a row of very plain
+counters on the page. Not very exciting, but it confirms that everything is
+installed and works as it should, and that the absolute filename was entered
+correctly. Other [[Tutorials]] will build upon this one by explaining how to modify
+the SVG and/or CSV file to create more interesting countersheets.
 
 
 
