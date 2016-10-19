@@ -4,7 +4,7 @@ small included examples.
 
 FIXME: images
 
-Begin by opening the *cards.svg* file in the
+Begin by opening the *counters.svg* file in the
 *examples* folder. It's whereever you unzipped
 the countersheetsextension you downloaded.
 
@@ -27,30 +27,33 @@ in the data file.
 A CSV file is a plain text file of _Comma Separated Values_ that can be exported
 from most or all spreadsheet applications or you can just use
 any text editor if you prefer. For the purpose of this tutorial though
-the file *cards.csv* to use already exists right there in the
-same folder with *cards.svg*. See?
+the file *counters.csv* to use already exists right there in the
+same folder with *counters.svg*. See?
 
 To run the extension you need to put the full (_absolute_) filename
 of the data file in the dialog text entry field. For instance
 on my computer for my file I need to type in
-*/home/pelle/Documents/countersheetsextension-2.0pre4/cards.csv*.
+*/home/pelle/Documents/countersheetsextension-2.0pre4/counters.csv*.
 On a Windows machine the name will probably begin with *C:*.
 
-Then click OK to run the extension!
+Then click OK to generate the counters!
 
 If the file can not be found the extension will fail, but also
 show an error message describing where it searched. It will look
-into some default paths on your computer. You should for instance
-be able to copy cards.csv to your user Documents folder and just
-put *cards.csv* in the dialog (no full path needed). Or you
+in some default paths on your computer. You should for instance
+be able to copy counters.csv to your user Documents folder and just
+put *counters.csv* in the dialog (no full path needed). Or you
 can look at the listed paths to get a good idea what that
 absolute filename needs to look like.
 
 Once you have figured out how to get the extension to run
-you should be rewarded by Inkscape filling up the page
-(several layers, in fact) with boring cards with some
-text. You are then ready to go on to the other
-tutorials.
+you should be rewarded by Inkscape rendering a row
+of very plain counters on the page. Not very exciting,
+but it confirms that everything is installed and works
+as it should, and that the absolute filename was
+entered correctly. Other [[Tutorials]] will build upon
+this one by explaining how to modify the SVG and/or
+CSV file to create more interesting countersheets.
 
 
 
