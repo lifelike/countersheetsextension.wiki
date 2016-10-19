@@ -25,3 +25,5 @@ At this point you probably want to start going through
 the [[Beginner Tutorials][Tutorials for Beginners]] to verify that things
 are working as they should and to learn how to use
 the extension.
+
+FIXME: images

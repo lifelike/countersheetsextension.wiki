@@ -1,0 +1,14 @@
+These tutorials are meant to show the very basics
+of how to use the countersheetsextension for Inkscape.
+It is probably a good idea to look through them
+in order and at least skim the instructions for all
+of them before going on to do anything more
+advanced.
+
+The tutorials will not say much about how to use
+Inkscape. There are many excellent tutorials and
+books to learn that from.
+
+FIXME: include links to good Inkscape tutorials here
+
+- [[Your First Countersheet]]

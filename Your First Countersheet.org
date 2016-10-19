@@ -1,0 +1,56 @@
+This tutorial shows how to run the extension (that is
+assumed to be already [[Install][Installed]]) using one of the
+small included examples.
+
+FIXME: images
+
+Begin by opening the *cards.svg* file in the
+*examples* folder. It's whereever you unzipped
+the countersheetsextension you downloaded.
+
+Now run the extension in the *Extensions*
+menu in the *Boardgames* submenu. The extension
+is called *Create Countersheet* in the menu.
+You should see a dialog with some options.
+
+FIXME: image of dialog
+
+The most important thing to do is to enter
+the name of the *Data File (CSV)*. The data
+in that file is used by the extension to know
+what counters (or cards etc) to generate.
+The SVG file contains the _templates_ describing
+what the counters look like, but you can modify
+text and attributes (colors etc) from columns
+in the data file.
+
+A CSV file is a plain text file of _Comma Separated Values_ that can be exported
+from most or all spreadsheet applications or you can just use
+any text editor if you prefer. For the purpose of this tutorial though
+the file *cards.csv* to use already exists right there in the
+same folder with *cards.svg*. See?
+
+To run the extension you need to put the full (_absolute_) filename
+of the data file in the dialog text entry field. For instance
+on my computer for my file I need to type in
+*/home/pelle/Documents/countersheetsextension-2.0pre4/cards.csv*.
+On a Windows machine the name will probably begin with *C:*.
+
+Then click OK to run the extension!
+
+If the file can not be found the extension will fail, but also
+show an error message describing where it searched. It will look
+into some default paths on your computer. You should for instance
+be able to copy cards.csv to your user Documents folder and just
+put *cards.csv* in the dialog (no full path needed). Or you
+can look at the listed paths to get a good idea what that
+absolute filename needs to look like.
+
+Once you have figured out how to get the extension to run
+you should be rewarded by Inkscape filling up the page
+(several layers, in fact) with boring cards with some
+text. You are then ready to go on to the other
+tutorials.
+
+
+
