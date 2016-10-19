@@ -1,0 +1,11 @@
+It is probably a good idea to look through these
+in order, at least the first few ones about
+how to get started using the extension.
+
+The tutorials will not say much about how to use
+Inkscape. There are many excellent tutorials and
+books to learn that from.
+
+FIXME: include links to good Inkscape tutorials here
+
+- [[Your First Countersheet]]
