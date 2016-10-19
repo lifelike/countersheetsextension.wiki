@@ -2,7 +2,7 @@ There is no installer for the countersheetsextension. You need
 to manually copy two files.
 
 Get the latest version (zip) here:
-https://github.com/lifelike/countersheetsextension/releases
+[[https://github.com/lifelike/countersheetsextension/releases]]
 
 Unzip it somewhere. The zip contains examples that you
 might want to refer to later, so you probably want to choose
