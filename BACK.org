@@ -1,0 +1,16 @@
+*BACK* in a cell in a header in the CSV means
+that the counters below that header can have
+two sides. To make a specific counter actually
+have two sides there must also be a *BACK* in
+the cell for that row in that column, so it
+can be controlled per counter if it will
+have a back generated or not.
+
+Backs of counters are automatically positioned
+to mirror the fronts, so that the two sheets
+can be glued to the opposite sides of eg
+a sheet of cardboard and have all the counters
+match up properly.
+
+Also see: [[Copy to Back]], [[Double-Sided Counters]]
+

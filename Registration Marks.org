@@ -1,0 +1,30 @@
+Registration Marks are used to make manual
+cutting of countersheets easier. They are not
+the type of marks used to align a countersheet
+in a die-cutter. For that kind of marks they
+have to be added to the SVG template manually
+(can be done in a separate layer before running
+the extension).
+
+Generate registration marks by setting
+*Registration Marks Length* to some positive
+number. The length is in dots. 90 means marks
+that are 1 inch long (and that is probably too much
+for most uses).
+
+Registration marks are only generated on the
+front of sheets and appear as dashed lines outside
+of the edges of each generated block of counters.
+
+When using a [[countersheet_layout]] layer to control
+where to put counters the marks will be added around
+the area marked up for each block, so no matter what
+length of marks are used the counters will show up
+at the same locations.
+
+When not using [[countersheet_layout]], which means the
+entire document page area will be used as one big block
+to fill with counters, the marks will start along
+the page borders and grow inwards, so the longer the
+registration marks are the fewer counters will fit
+on the page.

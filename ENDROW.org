@@ -1,0 +1,13 @@
+If a row in the CSV data file contains only
+a single cell in the leftmost column saying
+*ENDROW* that means no more counters will
+be generated for the current row. The next
+one will be first on the next row in the
+current box, or the first one in the next
+box if this was the last row in the current box.
+
+See the [[countersheet_layout]] topic for
+information about boxes in the countersheetslayout.
+
+See also: [[ENDBOX]]
+

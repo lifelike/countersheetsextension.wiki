@@ -8,5 +8,23 @@ learn that from [[https://inkscape.org/en/learn/tutorials/][elsewhere]]. Also tr
 the book /Inkscape, A Guide to a Vector Drawing Program, 4th Edition/
 by Tavmjong Bah that is [[http://tavmjong.free.fr/INKSCAPE/MANUAL/html/index.php][available free online]].
 
+* General Tutorials
+
+These go through basic concepts that are useful for
+almost any use of the countersheetsextension.
+
 - [[Your First Countersheet]]
 - [[Cards]]
+- [[Editing Counters]]
+- [[Editing Templates]]
+- [[Double-Sided Counters]]
+
+* Specific Tutorials(?)
+
+These are more optional and covers more specific
+use cases. Some are more ppadvanced and require more
+experience with the extension or Inkscape.
+
+(FIXME: There is no Specific Tutorial yet.)
+
+

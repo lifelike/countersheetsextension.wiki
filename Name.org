@@ -1,0 +1,18 @@
+A countersheet Name can be set in the dialog
+when running the extension. This currently
+only is used to set the names of the generated
+layers.
+
+One practical use of this is that the
+extension will refuse to render countersheets
+if the layers already exists. By setting a
+Name new sheets can be generated.
+
+In some future version of the countersheetsextension
+it is likely that there will be support for including
+extra content to copy to each sheet and that the Name
+given will also be possible to automatically include
+on each sheet. Perhaps useful if using the same
+SVG template to generate counters for different games
+and wanting the game name to be printed somewhere on
+each sheet.

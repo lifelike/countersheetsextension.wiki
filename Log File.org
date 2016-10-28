@@ -1,0 +1,8 @@
+The *Log File* setting when creating a countersheet
+is for debugging purposes when developing the
+extension. It is not likely to be of use to most users,
+except possibly for making nicer bug reports.
+
+*Warning*: If there is a filename set for the *Log File* that file
+*will* be overwritten by the log (if the user has
+permission to do so).

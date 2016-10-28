@@ -1,0 +1,31 @@
+A template for the countersheetsextension is
+just a SVG group of objects that describe how
+a counter should look.
+
+A template must contain one rectangle object
+that defines the size of the counter to
+generate and also is used to get the relative
+position of each other part in the template.
+
+The id attribute of the rectangle is the
+name of the template that must be used in
+the CSV when refering to the template. To
+see or edit the id use the Object Properties
+found in the right-click context menu in Inkscape
+for the rectangle. The id of the group is
+*not* used.
+
+It is possible to position part of a template
+outside of its rectangle. They will end up outside
+of the counter in the generated sheet, and possibly
+end up behind other counters. In general this is
+probably not a good idea.
+
+Multiple templates can be combined into a single counter.
+FIXME: write a page about that and add link here
+
+Templates can be used excluding its id rectangle, for
+cases when no visible rectangle is wanted (eg non-rectangular counters).
+FIXME: write a page about that and add link here
+
+See also: [[Editing Templates]]
