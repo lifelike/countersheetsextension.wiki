@@ -6,7 +6,7 @@ Some documents will be for some more specific
 use and call them something other than counters.
 
 A good place to start is probably the [[Install][Installation Instructions]]. Then there are a few
-[[Tutorials]] and then some [[Topics.org][Documents on Specific Topics]]
+[[Tutorials]] and then some [[Topics][Documents on Specific Topics]]
 to learn about all (or most of) the things the extension can do.
 
 Need more help? Search the boardgamegeek forums. :)
