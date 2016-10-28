@@ -9,5 +9,15 @@ box if this was the last row in the current box.
 See the [[countersheet_layout]] topic for
 information about boxes in the countersheetslayout.
 
+The *numbers-endrow.csv* file contains several uses
+of *ENDROW* to demonstrate its effect. It can be used
+with the *numbers.svg* template SVG. Notice how the first
+ENDROW, after 5, has no effect as that row is ending
+right there anyway. The *ENDROWs* after 12 and 19 just
+end their rows as expected. The *ENDROW* after 16
+ends that entire box as there is no more room in that box.
+
+FIXME: insert image showing generated sheet from numbers-endrow.csv
+
 See also: [[ENDBOX]]
 

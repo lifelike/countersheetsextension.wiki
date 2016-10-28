@@ -5,13 +5,14 @@ step-by-step instructions the way the
 [[Tutorials]] do, but are more like a reference
 of what can be done.
 
+- [[Cards]]
 - [[countersheet_layout]]
 - [[BACK]]
 - [[ENDBOX]]
 - [[ENDROW]]
 - [[Log File]]
+- [[Mail Merge]]
 - [[Name]]
 - [[PDF Export]]
 - [[PNG Export]]
 - [[Registration Marks]]
-

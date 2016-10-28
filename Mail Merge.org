@@ -1,0 +1,9 @@
+The countersheetsextension can be used as a generic
+mail merge tool for Inkscape. Anything said elsewhere
+on the wiki really about counters (or cards or other
+components) applies to generating mail texts from
+templates, or sheets of address labels, or whatever
+else it is that mail merge tools are commonly used
+for.
+
+See: [[Cards]], [[Your First Counters]]

@@ -14,7 +14,6 @@ These go through basic concepts that are useful for
 almost any use of the countersheetsextension.
 
 - [[Your First Countersheet]]
-- [[Cards]]
 - [[Editing Counters]]
 - [[Editing Templates]]
 - [[Double-Sided Counters]]
