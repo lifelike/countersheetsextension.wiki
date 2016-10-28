@@ -8,6 +8,6 @@ any [[Registration Marks]]), but using a
 [[countersheet_layout]] layer it is possible to
 create sheets consisting of several smaller
 boxes instead to have more control of
-where counters epnd up.
+where counters end up.
 
 See also: [[ENDROW]], [[countersheet_layout]]
