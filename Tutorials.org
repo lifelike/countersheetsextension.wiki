@@ -9,3 +9,4 @@ the book /Inkscape, A Guide to a Vector Drawing Program, 4th Edition/
 by Tavmjong Bah that is [[http://tavmjong.free.fr/INKSCAPE/MANUAL/html/index.php][available free online]].
 
 - [[Your First Countersheet]]
+- [[Cards]]
