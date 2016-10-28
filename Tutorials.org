@@ -4,10 +4,8 @@ how to get started using the extension.
 
 The tutorials will not say much about how to use
 Inkscape. There are many excellent tutorials to
-learn that from [[https://inkscape.org/en/learn/tutorials/][elsewhere]]. You can also start
-with the excellent book /Inkscape, A Guide to a Vector Drawing Program, 4th Edition/
+learn that from [[https://inkscape.org/en/learn/tutorials/][elsewhere]]. Also try
+the book /Inkscape, A Guide to a Vector Drawing Program, 4th Edition/
 by Tavmjong Bah that is [[http://tavmjong.free.fr/INKSCAPE/MANUAL/html/index.php][available free online]].
-
-FIXME: include links to good Inkscape tutorials here
 
 - [[Your First Countersheet]]
