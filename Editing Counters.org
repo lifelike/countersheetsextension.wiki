@@ -106,3 +106,10 @@ It can be useful to have multiple CSV files
 for use with the same SVG. For instance
 different games (or expansions) can share
 the same templates this way.
+
+Knowing how to edit counters by modifying the CSV can be enough
+to make use of the countersheetsextension for making simple
+prototypes based on the included examples, or making sheets
+based on templates created by someone else. Realistically though
+for most users it is a good idea to also be familiar with
+[[Editing Templates]].

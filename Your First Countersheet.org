@@ -50,8 +50,12 @@ to get the full path correct.
 Once the extension runs without errors it should produce a row of very plain
 counters on the page. Not very exciting, but it confirms that everything is
 installed and works as it should, and that the absolute filename was entered
-correctly. Other [[Tutorials]] will build upon this one by explaining how to modify
-the SVG and/or CSV file to create more interesting countersheets.
+correctly.
+
+After having all of this figured out it is probably a good idea to also have a
+look at [[Editing Counters]] and [[Editing Templates]] to be able to do anything useful
+with the extension.
+
 
 
 
