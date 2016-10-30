@@ -1,0 +1,28 @@
+It can be useful to be able to include a part
+of a template only on some counters. For
+this set the header of a column to *id?*
+where *id* is the id-attribute of an
+object in the template (set
+in Object Properties). For each counter
+in that column there should be a *y*
+to include that object on
+the counter. All other values means
+that the object should not be included.
+
+The object to optionally include can be a group of objects as well
+(create a group, ctrl-G, in Inkscape and set the id
+of the group).
+
+One or more option columns can always be replaced by
+a single [[Multiselect]]. It is a matter of taste which
+one to use to make the data easier to edit (and read).
+
+*?* is also used for id [[Wildcards]], but at the
+end of the header it will always indicate that
+an object is used. A header that ends in
+a dash followed by a questionmark *-?*
+enables [[Multiselect]] instead (so to use
+the options feature it will not be a good
+idea to use an id that ends in a dash).
+
+See also: [[Wildcards]], [[Multiselect]]

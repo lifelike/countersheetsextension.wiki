@@ -18,7 +18,13 @@ the CSV (see [[Editing Counters]] tutorial)!
 
 So open up the *counters.csv* example data file.
 
-FIXME: insert image
+|------+--------+------|
+| unit | combat | move |
+|------+--------+------|
+|    3 |      5 |    4 |
+|------+--------+------|
+|    2 |      2 |    3 |
+|------+--------+------|
 
 Optional: Try to *Generate Countersheet* now just to make sure everything
 still works as intended.
@@ -58,6 +64,14 @@ the countersheet. Notice that the order of the counters on the back of the sheet
 are properly mirrored for each counter's sides to line up correctly when sheets
 are printed and glued together.
 
+|-------+--------+------+------+--------|
+| unit> | combat | move | BACK | combat |
+|-------+--------+------+------+--------|
+|     3 |      5 |    4 | BACK |      3 |
+|-------+--------+------+------+--------|
+|     2 |      2 |    3 | BACK |      1 |
+|-------+--------+------+------+--------|
+
 FIXME: image showing counters with BACK
 FIXME: image showing generated counters (both sides)
 
@@ -71,7 +85,14 @@ simple trick: Add a > (greater-than) sign after /move/ in the header, just as we
 did for the template! Now *Generate Countersheet* and the back of each counter
 should have the same move rating as the front.
 
-FIXME: image showing spreadsheet (counters-2sides.csv)
+|-------+--------+-------+------+--------|
+| unit> | combat | move> | BACK | combat |
+|-------+--------+-------+------+--------|
+|     3 |      5 |     4 | BACK |      3 |
+|-------+--------+-------+------+--------|
+|     2 |      2 |     3 | BACK |      1 |
+|-------+--------+-------+------+--------|
+
 FIXME: image showing final countersheets
 
 It is also possible to use different templates for the front and

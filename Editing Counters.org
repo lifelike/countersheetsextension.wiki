@@ -15,7 +15,13 @@ Open *counters.csv* in a spreadsheet
 application or plain text editor (not
 word processor) of your choice.
 
-FIXME: spreadsheet image
+|------+--------+------|
+| unit | combat | move |
+|------+--------+------|
+|    3 |      5 |    4 |
+|------+--------+------|
+|    2 |      2 |    3 |
+|------+--------+------|
 
 The first row is the *headers* that
 are used by the extension to know what

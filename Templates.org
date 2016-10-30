@@ -22,7 +22,7 @@ end up behind other counters. In general this is
 probably not a good idea.
 
 Multiple templates can be combined into a single counter.
-FIXME: write a page about that and add link here
+See the [[Combining Templates]] page for details.
 
 Templates can be used excluding its id rectangle, for
 cases when no visible rectangle is wanted (eg non-rectangular counters).

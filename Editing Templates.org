@@ -89,7 +89,13 @@ part in the template, so change that heading to say /attack/ instead
 and add a new column with a /defend/ header. Add some values for
 the counters. *Generate Countersheet* to see the results!
 
-FIXME: insert image showing example spreadsheet
+|------+--------+--------+------|
+| unit | attack | defend | move |
+|------+--------+--------+------|
+|    3 |      5 |      7 |    4 |
+|------+--------+--------+------|
+|    2 |      2 |      3 |    3 |
+|------+--------+--------+------|
 
 It is easy to add more simple things like that. Maybe each unit
 needs a name? A size? Range? Name of parent formation? Just add text

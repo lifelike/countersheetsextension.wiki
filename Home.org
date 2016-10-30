@@ -1,13 +1,49 @@
 Welcome to the countersheetsextension wiki!
- In general the artifacts created by the extension are refered
+
+In general the artifacts created by the extension are refered
 to as countersheets, consisting of counters. But of course they could also be sheets of
 cards or any other things that a mail merger could be used for.
 Some documents will be for some more specific
 use and call them something other than counters.
 
-A good place to start is probably the [[Install][Installation Instructions]]. Then there are a few
-[[Tutorials]] and then some [[Topics][Documents on Specific Topics]]
-to learn about all (or most of) the things the extension can do.
+Not much will be said about how to use
+Inkscape. There are many excellent tutorials to
+learn that from [[https://inkscape.org/en/learn/tutorials/][elsewhere]]. Also try
+the book /Inkscape, A Guide to a Vector Drawing Program, 4th Edition/
+by Tavmjong Bah that is [[http://tavmjong.free.fr/INKSCAPE/MANUAL/html/index.php][available free online]].
+
+** Begin Here
+- [[Install][Installation Instructions]]
+- [[Your First Countersheet]]
+- [[Cards]]
+
+** Basic Concepts
+- [[Editing Counters]]
+- [[Editing Templates]]
+- [[Double-Sided Counters]]
+- [[Registration Marks]]
+- [[countersheet_layout]]
+
+** Useful Features
+- [[Set Attribute]]
+- [[Set Image]]
+- [[Set Style]]
+- [[Default Values]]
+- [[Wildcards]]
+- [[Clones]]
+- [[Option]]
+- [[Multiselect]]
+- [[PDF Export]]
+- [[PNG Export]]
+- [[Combining Templates]]
+
+** Advanced Concepts
+- [[Log File]]
+- [[Scripting]]
+- [[Running from Command-Line]]
+
+Unless otherwise specified the information in this wiki
+applies to version 2.0 of the countersheetsextension.
 
 Need more help? Search the boardgamegeek forums. :)
 

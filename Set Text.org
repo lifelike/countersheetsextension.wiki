@@ -1,0 +1,28 @@
+To set the text of a counter to something
+other than what the text is in the template
+the header for that column must match the
+*id* attribute of the text object
+to change (right-click the text and choose
+Object Properties to edit the id).
+
+It is possible to put a *%name%* placeholder (with any *name*) in the text and
+then use *name* as a column header to replace that text. That can be used to set
+the whole or only a part of a text object, and removes the need of setting the
+id. For an example of an effective use of that feature see the
+included *bold.svg* (and *bold.csv*) example.
+
+There are two types of text objects in Inkscape. Just clicking when using the
+text tool creates a single-line text object. Dragging with the text tool creates
+a multi-like text object with automatic line-wrapping. When setting texts for
+the latter type of objects it can be useful to be able to insert multi-line
+texts from the CSV. To make that easier to do any occurrence of *\n*
+(/backslash/ followed immediately by a lower-case /n/) will create a line-break
+when setting the value of the multi-line text. It will not have any special
+effect on a single-line text and will just be inserted as-is.
+
+A future version (2.1?) will include support for also reading
+the contents of a text file to use for texts, and line-breaks
+in that file will be used for multi-line text objects as
+expected.
+
+See also: [[Editing Counters]], [[Templates]], [[Wildcards]]
