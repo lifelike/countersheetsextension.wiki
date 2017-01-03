@@ -34,8 +34,12 @@ same folder with *counters.svg*. See?
 To run the extension the full (_absolute_) filename
 of the data file is needed in the dialog text entry field. For instance
 on my computer for my file I need to type in
-*/home/pelle/Documents/countersheetsextension-2.0pre4/counters.csv*.
-On a Windows machine the name will probably begin with *C:*.
+*/home/pelle/Documents/countersheetsextension-2.0pre4/examples\counters.csv*.
+On a Windows machine the name will probably begin with *C:*
+like *C:\Users\pelle\src\countersheetsextension-2.0pre4\examples\counters.csv*
+(you can find out by looking up the file in the Windows Explorer and right-clicking
+to get to its Properties where the Location of the file can be copied, and then
+just add the filename to the location).
 
 The other values are less important. They can be left set to
 their default values for now.
