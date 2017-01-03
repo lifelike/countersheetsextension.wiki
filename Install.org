@@ -12,7 +12,8 @@ Copy the files *countersheets.py* and *countersheets.inx*
 to the Inkscape extensions folder. The correct
 location can be found by searching locally for *inkex.py*.
 Where that file is, that is where the two files
-from the extension should go.
+from the extension should go. On Windows this might
+be something like *C:\Program Files\Inkscape\share\extensions*.
 
 Then start Inkscape, or restart it if it was already
 running.
