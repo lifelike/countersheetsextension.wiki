@@ -4,6 +4,11 @@ files must be manually copied.
 Get the latest version (zip) here:
 [[https://github.com/lifelike/countersheetsextension/releases]]
 
+Version 2.0pre5 and later required Inkscape 0.92 to run. To run
+in older versions of Inkscape 2.0pre4 or older must be downloaded
+(but it is recommended to instead upgrade Inkscape and use the
+latest version of the extension).
+
 Unzip it somewhere. The zip contains examples that are
 used in the [[Tutorials]], so it is good to keep the
 unzipped contents where they are easy to find.
