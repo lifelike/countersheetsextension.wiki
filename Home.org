@@ -23,6 +23,7 @@ by Tavmjong Bah that is [[http://tavmjong.free.fr/INKSCAPE/MANUAL/html/index.php
 - [[Double-Sided Counters]]
 - [[Registration Marks]]
 - [[countersheet_layout]]
+- [[Bleed]]
 
 ** Useful Features
 - [[Set Attribute]]
