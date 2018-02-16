@@ -48,3 +48,4 @@ applies to version 2.0 of the countersheetsextension.
 
 Need more help? Search the boardgamegeek forums. :)
 
+[Changelogs]

@@ -1,0 +1,32 @@
+** 2.1
+
+- [[Bleed]]. There is an option to enable it. Requires a change to templates to add
+  what to show in the bleed area.
+
+(insert image)
+
+- Simple text styling. \*bold\* and \/italics\/ in text, just like that.
+
+(insert image)
+
+- [[Sheet Backgrounds]]. You can define in layers cs_background_front and
+  cs_background_back anything that should appear on the front and back of all
+  sheets, and special markers %PAGE%, %PAGES%, and %NAME% will be replaced
+  on each sheet.
+
+(insert image)
+
+- Import text from external files. Sometimes the spreadsheet felt a bit messy
+  with long multi-like texts for cards, so now they can instead refer to an
+  external text-file.
+
+- Original drawing layers are automatically hidden. No longer a need to hide the
+  cs_layout layer, and all templates can be inside of the page instead of
+  somewhere outside.
+
+- All dimensions input in the dialog now are given with any units instead of
+  various hard-coded ones.
+
+- Registration marks can be expanded to also draw lines over the entire sheet
+  instead of just being drawn around the edges. I actually do not think this is
+  a good idea, but still. See [[Registration Marks]].
