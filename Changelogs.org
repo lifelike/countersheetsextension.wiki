@@ -20,10 +20,6 @@
   with long multi-like texts for cards, so now they can instead refer to an
   external text-file.
 
-- Original drawing layers are automatically hidden. No longer a need to hide the
-  cs_layout layer, and all templates can be inside of the page instead of
-  somewhere outside.
-
 - All dimensions input in the dialog now are given with any units instead of
   various hard-coded ones.
 
