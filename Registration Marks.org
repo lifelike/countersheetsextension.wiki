@@ -8,9 +8,16 @@ the extension).
 
 Generate registration marks by setting
 *Registration Marks Length* to some positive
-number. The length is in dots. 90 means marks
-that are 1 inch long (and that is probably too much
-for most uses).
+number. If a number without units are given
+it will be interpreted as SVG /user units/
+(also known as /px/) which is rarely useful
+(that length depends on the document template
+used and is for instance different in the
+default templates for A4 and letter size
+documents, not to be confused with
+screen pixels). The default length is /10pt/.
+Other units that could be useful to use
+would for instance include /mm/ or /in/.
 
 Registration marks are only generated on the
 front of sheets and appear as dashed lines outside
