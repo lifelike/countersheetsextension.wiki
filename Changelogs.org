@@ -11,7 +11,7 @@
 
 - [[Sheet Backgrounds]]. You can define in layers cs_background_front and
   cs_background_back anything that should appear on the front and back of all
-  sheets, and special markers %PAGE%, %PAGES%, and %NAME% will be replaced
+  sheets, and special markers %SHEET% and %SHEETS% will be replaced
   on each sheet.
 
 (insert image)
@@ -26,6 +26,11 @@
 
 - All dimensions input in the dialog now are given with any units instead of
   various hard-coded ones.
+
+- Registration marks have been expanded with lines drawn parallel to the
+  edges of each block of generated counters, on both back and front
+  sheets. This is to make it easier to align front and back sheets.
+  Inspiration taken from this bgg thread: [[https://boardgamegeek.com/thread/1943381/method-making-double-sided-counters]]
 
 - Registration marks can be expanded to also draw lines over the entire sheet
   instead of just being drawn around the edges. I actually do not think this is

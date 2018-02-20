@@ -37,6 +37,7 @@ by Tavmjong Bah that is [[http://tavmjong.free.fr/INKSCAPE/MANUAL/html/index.php
 - [[PDF Export]]
 - [[PNG Export]]
 - [[Combining Templates]]
+- [[Sheet Backgrounds]]
 
 ** Advanced Concepts
 - [[Log File]]
