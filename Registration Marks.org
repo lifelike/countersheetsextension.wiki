@@ -35,3 +35,12 @@ to fill with counters, the marks will start along
 the page borders and grow inwards, so the longer the
 registration marks are the fewer counters will fit
 on the page.
+
+Enabling the *Full Registration Marks* option causes
+registration marks to go all the way across blocks
+of counters instead of just appear along the edges.
+(This is not really recommended as it requires very
+precise cutting of the sheets to not leave remains
+of the lines visible. For cutting sheets using
+scissors it has its merits though and there might
+be other special cases when it can be useful.)
