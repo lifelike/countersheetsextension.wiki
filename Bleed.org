@@ -43,7 +43,7 @@ make the edges look right when a cut is made slightly off
 the intended line.
 
 If the counter has a border the fill area obviously should
-matche the color of the border. Some experimentation using
+match the color of the border. Some experimentation using
 two or more rectangles behind each other, and/or complex
 gradient styles, might be required to get a good bleed
 area around the counter.
@@ -52,5 +52,13 @@ Typically you will only need a few mm of bleed. The maximum
 that will be kept is the same size as the counter itself
 in any direction, but that should be far more than is
 ever needed.
+
+There is a *bleed.svg* (and *bleed.csv*) example in the
+/examples/ folder that demonstrates the bleed feature, although
+the colors used in the example are deliberately not very
+good (they are chosen to make it obvious what parts of the
+bleed are kept or not, whereas in practice you want the
+bleed to blend in with the other parts of the counter and
+not stand out like that).
 
 See also: [[Templates]], [[Editing Templates]]
