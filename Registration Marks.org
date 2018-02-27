@@ -36,6 +36,16 @@ the page borders and grow inwards, so the longer the
 registration marks are the fewer counters will fit
 on the page.
 
+Registration marks can be styled by having an
+object with id *cs_regstyle* anywhere in the drawing
+before generating the countersheet. The style of
+that object will be copied verbatim into the style
+attribute of every generated registration mark
+line. See for example *examples/faces_multiselect.svg*
+that has a *cs_regstyle* line that is orange with
+a dashed line that is used instead of the default
+solid grey lines when a countersheet is generated.
+
 Enabling the *Full Registration Marks* option causes
 registration marks to go all the way across blocks
 of counters instead of just appear along the edges.
