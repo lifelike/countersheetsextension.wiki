@@ -22,7 +22,7 @@ by Tavmjong Bah that is [[http://tavmjong.free.fr/INKSCAPE/MANUAL/html/index.php
 - [[Editing Templates]]
 - [[Double-Sided Counters]]
 - [[Registration Marks]]
-- [[countersheet_layout]]
+- [[cs_layout]]
 - [[Bleed]]
 
 ** Useful Features

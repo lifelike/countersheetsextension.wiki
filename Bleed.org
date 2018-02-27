@@ -14,7 +14,7 @@ When *Bleed* is enabled the extension will take care
 to clip the bleed area around each counter so that
 only the parts that should be visible remain.
 For instance all counters along the top edge of
-a layout box (see [[countersheet_layout]]) will have
+a layout box (see [[cs_layout]]) will have
 bleed extending above them. Those on the left edge
 will have bleed to their left.
 

@@ -6,7 +6,7 @@ one will be first on the next row in the
 current box, or the first one in the next
 box if this was the last row in the current box.
 
-See the [[countersheet_layout]] topic for
+See the [[cs_layout]] topic for
 information about boxes in the countersheetslayout.
 
 The *numbers-endrow.csv* file contains several uses

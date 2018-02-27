@@ -5,9 +5,9 @@ be generated for the current box.
 
 A box is by default the entire page (minus
 any [[Registration Marks]]), but using a
-[[countersheet_layout]] layer it is possible to
+[[cs_layout]] layer it is possible to
 create sheets consisting of several smaller
 boxes instead to have more control of
 where counters end up.
 
-See also: [[ENDROW]], [[countersheet_layout]]
+See also: [[ENDROW]], [[cs_layout]]

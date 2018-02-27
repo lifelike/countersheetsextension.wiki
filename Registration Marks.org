@@ -23,13 +23,13 @@ Registration marks are only generated on the
 front of sheets and appear as dashed lines outside
 of the edges of each generated block of counters.
 
-When using a [[countersheet_layout]] layer to control
+When using a [[cs_layout]] layer to control
 where to put counters the marks will be added around
 the area marked up for each block, so no matter what
 length of marks are used the counters will show up
 at the same locations.
 
-When not using [[countersheet_layout]], which means the
+When not using [[cs_layout]], which means the
 entire document page area will be used as one big block
 to fill with counters, the marks will start along
 the page borders and grow inwards, so the longer the
