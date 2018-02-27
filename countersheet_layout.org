@@ -43,7 +43,6 @@ clutter to the page if it is left visible, and hiding the entire layer is
 quicker and easier to work with than to make the rectangles transparent.
 
 For backwards compatibility the old name *countersheet_layout* is
-also supported. If there are layers with both of those two names
-in the document then there is no guarantee about which one will
-be used. Some future version will no longer look for
-*countersheet_layout* to avoid potential confusion.
+also supported and used if there is no *cs_layout* layer. The old
+name might be removed in a (far) future version of the extension.
+
