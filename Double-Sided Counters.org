@@ -72,7 +72,6 @@ are printed and glued together.
 |     2 |      2 |    3 | BACK |      1 |
 |-------+--------+------+------+--------|
 
-FIXME: image showing counters with BACK
 FIXME: image showing generated counters (both sides)
 
 Saw anything strange about the generated counters? Yup, they all have a movement
