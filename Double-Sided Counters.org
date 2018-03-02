@@ -48,8 +48,9 @@ some lowered values for each unit. For instance the units that had
 reduced to 1. Try to *Generate Countersheet*! Did that work? Probably
 not. Adding a BACK header is not enough. Because there can be
 a mix of single-sided and double-sided counters on the same sheet,
-the cell in the column below BACK must also say BACK for each row
-that should generate a double-sided counter. Just add BACK for each
+the cell in the column below BACK must also say *y* (or *yes*, or just a *x*)
+for each row
+that should generate a double-sided counter. Just add *y* for each
 row of counters and *Generate Countersheet* again.
 
 Still no counters. That is because we have not said anything about what
@@ -67,9 +68,9 @@ are printed and glued together.
 |-------+--------+------+------+--------|
 | unit> | combat | move | BACK | combat |
 |-------+--------+------+------+--------|
-|     3 |      5 |    4 | BACK |      3 |
+|     3 |      5 |    4 | y    |      3 |
 |-------+--------+------+------+--------|
-|     2 |      2 |    3 | BACK |      1 |
+|     2 |      2 |    3 | y    |      1 |
 |-------+--------+------+------+--------|
 
 FIXME: image showing counters with BACK
@@ -88,9 +89,9 @@ should have the same move rating as the front.
 |-------+--------+-------+------+--------|
 | unit> | combat | move> | BACK | combat |
 |-------+--------+-------+------+--------|
-|     3 |      5 |     4 | BACK |      3 |
+|     3 |      5 |     4 | y    |      3 |
 |-------+--------+-------+------+--------|
-|     2 |      2 |     3 | BACK |      1 |
+|     2 |      2 |     3 | y    |      1 |
 |-------+--------+-------+------+--------|
 
 FIXME: image showing final countersheets
@@ -100,6 +101,6 @@ back of a counter, but that is outside of the scope of this
 tutorial.
 
 tl;dr:
-1. The header and each row needs a BACK (in the same column).
+1. The header needs a BACK and each row below a y/yes/x (in the same column).
 2. Append a > to each cell that should be copied over to the back, including the template name.
 3. Add columns to the right of BACK for things that are specific to back of counters.
