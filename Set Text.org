@@ -22,6 +22,16 @@ texts from the CSV. To make that easier to do any occurrence of *\n*
 when setting the value of the multi-line text. It will not have any special
 effect on a single-line text and will just be inserted as-is.
 
+In single-line texts (only, /not/ multi-line texts)
+images can be inlined using the syntax
+*{filename.png}* (ie the filename in curly braces).
+There is currently no possibilitiy to modify
+the size or exact alignment of the inserted image.
+If the image used is not square (ie 1:1 aspect ratio) they
+will be deformed. The extension will crash with a rather
+wordy error-message if there is an attempt to inline an
+image in any other place than in a single-line text.
+
 The contents of an external file can be read into a text object by putting
 *<<filename.txt* in a CSV cell, where filename.txt can be any filename.
 New-lines in the file will be preserved (so no need for the *\n* workaround
