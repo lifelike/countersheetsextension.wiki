@@ -31,7 +31,8 @@ The first column header (/unit/) says
 that the template /unit/ is to be used
 for these counters. Templates and how
 to edit them or make new ones will
-be described elsewhere (FIXME: link).
+be described on the page about
+[[Editing Templates]].
 
 Each of the following rows describes one counter to generate. The number in the
 leftmost cell (the column with /unit/ header) says how many copies of that
@@ -69,9 +70,7 @@ empty row should be added. An empty
 row tells the extension that the
 following row is a new header, to make
 it possible to mix different types
-of counters in the same CSV file. That
-is the topic of some later tutorial
-though (FIXME: link).
+of counters in the same CSV file.
 
 After editing the data, make sure the
 result is saved as (or exported to)
