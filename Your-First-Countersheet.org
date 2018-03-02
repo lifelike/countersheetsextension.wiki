@@ -2,8 +2,6 @@ This tutorial shows how to run the extension (that is
 assumed to be already [[Install][Installed]]) using one of the
 small included examples.
 
-FIXME: images
-
 Begin by opening the *counters.svg* file in the
 *examples* folder. It's whereever the downloaded
 zip was unzipped.
@@ -13,8 +11,6 @@ menu in the *Boardgames* submenu. The extension
 is called *Create Countersheet* in the menu.
 A dialog window with some options should
 appear.
-
-FIXME: image of dialog
 
 The most important thing to do is to enter
 the name of the *Data File (CSV)*. The data

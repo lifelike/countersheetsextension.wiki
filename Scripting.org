@@ -18,4 +18,3 @@ The only thing needed is a script to output the data with
 the headers and format required to be used by the extension
 before running it.
 
-FIXME: include example script (bash? python?)

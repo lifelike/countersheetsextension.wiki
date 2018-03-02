@@ -28,5 +28,3 @@ Now *Create Countersheet* should appear in the
 in Inkscape.
 
 Everything should be ready for the [[Tutorials]] now.
-
-FIXME: images
