@@ -27,7 +27,10 @@ So open up the *counters.csv* example data file.
 |------+--------+------|
 
 Optional: Try to *Generate Countersheet* now just to make sure everything
-still works as intended.
+still works as intended. You should get a single sheet with a total
+of 5 counters.
+
+[[2sided-1.png]]
 
 Remember the trick mentioned in [[Editing Counters]] to generate counters then
 undo (ctrl-Z) to quickly get back to a clean state to do more edits
@@ -45,7 +48,19 @@ the back of each counter should probably be lower than on its front.
 Add a /combat/ header in the cell to the right of BACK and fill in
 some lowered values for each unit. For instance the units that had
 5 on the front can have 3 on the back, the units that had 2 can be
-reduced to 1. Try to *Generate Countersheet*! Did that work? Probably
+reduced to 1.
+
+
+|-------+--------+------+------+--------|
+| unit> | combat | move | BACK | combat |
+|-------+--------+------+------+--------|
+|     3 |      5 |    4 |      |      3 |
+|-------+--------+------+------+--------|
+|     2 |      2 |    3 |      |      1 |
+|-------+--------+------+------+--------|
+
+
+Try to *Generate Countersheet*! Did that work? Probably
 not. Adding a BACK header is not enough. Because there can be
 a mix of single-sided and double-sided counters on the same sheet,
 the cell in the column below BACK must also say *y* (or *yes*, or just a *x*)
@@ -73,7 +88,7 @@ are printed and glued together.
 |     2 |      2 |    3 | y    |      1 |
 |-------+--------+------+------+--------|
 
-FIXME: image showing generated counters (both sides)
+[[2sided-2.png]]
 
 Saw anything strange about the generated counters? Yup, they all have a movement
 rating of 7 on the back side! How is that? It happens because the template has
@@ -93,7 +108,7 @@ should have the same move rating as the front.
 |     2 |      2 |     3 | y    |      1 |
 |-------+--------+-------+------+--------|
 
-FIXME: image showing final countersheets
+[[2sided-3.png]]
 
 It is also possible to use different templates for the front and
 back of a counter, but that is outside of the scope of this
