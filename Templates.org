@@ -26,6 +26,5 @@ See the [[Combining Templates]] page for details.
 
 Templates can be used excluding its id rectangle, for
 cases when no visible rectangle is wanted (eg non-rectangular counters).
-FIXME: write a page about that and add link here
 
 See also: [[Editing Templates]]

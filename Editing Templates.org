@@ -33,7 +33,7 @@ and groups can not span multiple layers.
 
 Find the template in *counters.svg*.
 
-FIXME: image of what the template looks like
+[[counter_template.png]]
 
 Select it and Inkscape will say that 1 group has been selected. To edit a
 template it is usually easiest to first ungroup it. While Inkscape has support
@@ -64,7 +64,7 @@ editing more error-prone! Also having a rectangle is very useful to find the
 size of the template and the relative positions of its contents. The rectangle
 can of course be invisible (alpha 0) or there is a trick to use in the CSV to
 not include the rectangle when generating the countersheet, although that is
-outside of the scope for this tutorial. FIXME: link)
+outside of the scope for this tutorial.)
 
 The two large digits in the template have ids /combat/ and /move/.
 These of course match the columns with those headers in the CSV.
@@ -122,5 +122,4 @@ was accidentally broken.
 
 A single SVG can contain multiple templates to use for
 different counters. It is also possible to create counters
-by combining multiple templates. Those are topics for later
-tutorials though (FIXME: links).
+by [[Combining Templates]].

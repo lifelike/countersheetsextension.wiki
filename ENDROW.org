@@ -17,7 +17,7 @@ right there anyway. The *ENDROWs* after 12 and 19 just
 end their rows as expected. The *ENDROW* after 16
 ends that entire box as there is no more room in that box.
 
-FIXME: insert image showing generated sheet from numbers-endrow.csv
+[[numbers-endrow.png]]
 
 See also: [[ENDBOX]]
 
