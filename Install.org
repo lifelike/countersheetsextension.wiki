@@ -10,7 +10,7 @@ in older versions of Inkscape 2.0pre4 or older must be downloaded
 latest version of the extension).
 
 Unzip it somewhere. The zip contains examples that are
-used in the [[Tutorials]], so it is good to keep the
+used in various guides on this wiki, so it is good to keep the
 unzipped contents where they are easy to find.
 
 Copy the files *countersheets.py* and *countersheets.inx*
@@ -26,5 +26,3 @@ running.
 Now *Create Countersheet* should appear in the
 *Boardgames* submenu of the *Extensions* menu
 in Inkscape.
-
-Everything should be ready for the [[Tutorials]] now.
