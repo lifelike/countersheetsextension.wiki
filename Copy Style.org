@@ -33,3 +33,5 @@ method can in recent versions of Inkscape also
 be done by using swatches to define colors that
 can be easily modified to affect many objects
 in a drawing.
+
+Also see [[Set Style]].

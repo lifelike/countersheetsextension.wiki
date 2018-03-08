@@ -31,13 +31,12 @@ styling set at all:
 By looking at that value we can find the names of the parts that
 can be set for each counter. Common ones are *fill* and *stroke*.
 
-Example: To give the counters in the *counters.svg* example
-different colors for their movement rating numbers, add
-a column to *counters.csv* with a header /move[style:fill]/
-and then put a valid SVG color (eg /#143f99/ or /red/) in
-that column for each row. *Create Countersheet* to see
-the countersheet generated with different colors for
-the numbers.
+Example: To give the counters in the *counters.svg* example different colors for
+their movement rating numbers, add a column to *counters.csv* with a header
+/move[style:fill]/ and then put a valid SVG color (eg /#143f99/ or /red/) in
+that column for each row (see [[https://www.w3.org/TR/SVG11/types.html#ColorKeywords][this list of 140 or so standard SVG colorn names
+you can use]]). *Create Countersheet* to see the countersheet generated with
+different colors for the numbers.
 
 There is also special syntax available to [[copy%20the%20style][Copy Style]]
 from another given object in the SVG described
