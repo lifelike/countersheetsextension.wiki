@@ -38,6 +38,22 @@ that column for each row (see [[https://www.w3.org/TR/SVG11/types.html#ColorKeyw
 you can use]]). *Create Countersheet* to see the countersheet generated with
 different colors for the numbers.
 
+New in 2.1: It is possible to use the name of a color
+defined in the *Swatch* for the current drawing. Swatches
+are set up in the *Fill and Strokes* dialog. How to manage
+a swatch of colors is beyond the scope of this wiki.
+Use the name of the Swatch exactly as seen in the Inkscape
+user interface. It is also possible to reference gradients
+and patterns this way, although they will most likely be offset in
+unexpected ways and not really useful. It is recommended to
+instead use [[Copy Style]] to use gradients. The same is true
+for gradients saved in the Swatch.
+See
+for instance the documentation at
+http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Attributes-Fill-Stroke.html#Attributes-CustomSwatches
+
+
+
 There is also special syntax available to [[copy%20the%20style][Copy Style]]
 from another given object in the SVG described
 [[on%20its%20own%20page][Copy Style]].

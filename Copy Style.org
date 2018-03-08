@@ -24,9 +24,15 @@ only necessary to modify the fill of *bkg*
 and then generate the countersheet again to
 give all counters the new color.
 
-In future versions it is planned to support copying
-other things using the same syntax, and also to copy
-style from objects that are not rectangles.
+Note that before 2.1 this feature was very useful to
+set up named colors to make the CSV easier to
+edit (and to be able to modify colors WYSIWYG in
+the Inkscape user interface rather than putting
+color-codes in a spreadsheet). With the new
+support for using Inkscape color Swatches enabled
+in version 2.1 of the extension it is much more
+effective to use Swatches for setting up named
+colors to use.
 
 Some of the things that can be done using this
 method can in recent versions of Inkscape also
