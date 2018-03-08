@@ -6,6 +6,11 @@ a die-cutter for instance. If that layer is missing
 the countersheetsextension will fall back to use the
 entire document page area as one big box to put counters in.
 
+Before version 2.1 that layer was called *countersheet_layout*.
+That name is still supported in 2.1 for backwards
+compatibility, so there should be no rush to update old
+files.
+
 Probably any professional-looking countersheets are going to
 use *cs_layout* to have more control and to leave
 room on the sheets for additional contents, but filling
@@ -42,7 +47,4 @@ eye icon in the Inkscape layer dialog). It will most likely just be adding
 clutter to the page if it is left visible, and hiding the entire layer is
 quicker and easier to work with than to make the rectangles transparent.
 
-For backwards compatibility the old name *countersheet_layout* is
-also supported and used if there is no *cs_layout* layer. The old
-name might be removed in a (far) future version of the extension.
 

@@ -18,7 +18,8 @@ have a back generated or not.
 *Note:* For backwards compatibility it is also
 possible to use the word *BACK* in a cell
 below the header to enable the second side
-of that counter. Consider that deprecated.
+of that counter. That is the only word that
+worked before version 2.1.
 
 Backs of counters are automatically positioned
 to mirror the fronts, so that the two sheets

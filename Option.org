@@ -10,6 +10,9 @@ to include that object on
 the counter. All other values means
 that the object should not be included.
 
+In versions before 2.1 only *y* was
+supported to enable an option for a row.
+
 The object to optionally include can be a group of objects as well
 (create a group, ctrl-G, in Inkscape and set the id
 of the group).

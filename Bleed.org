@@ -1,3 +1,5 @@
+Available since version 2.1.
+
 Bleed is extra color added around the edges of counters
 to make sure that the white paper is not visible where
 there is the slightest mistake when cutting or punching

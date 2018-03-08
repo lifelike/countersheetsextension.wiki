@@ -68,6 +68,11 @@ for each row
 that should generate a double-sided counter. Just add *y* for each
 row of counters and *Generate Countersheet* again.
 
+(NOTE: Before version 2.1 you had to put *BACK* instead in each cell
+in that row, so if you are still on an older version type in that
+instead.)
+
+
 Still no counters. That is because we have not said anything about what
 counter to use for the back of each counter. Counters can have sides
 that look very different from each other, so there is no assumption

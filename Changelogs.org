@@ -1,24 +1,20 @@
 ** 2.1
-
 - [[Bleed]]. There is an option to enable it. Requires a change to templates to add
   what to show in the bleed area.
 
-(insert image)
-
 - Simple text styling. \*bold\* and \/italics\/ in text, just like that.
 
-(insert image)
+- Inline images in text: {imagename.png}. Only works in single-line text (not multi-line
+  flowing text that you create by dragging a box with the text-tool).
 
 - [[Sheet Backgrounds]]. You can define in layers cs_background_front and
   cs_background_back anything that should appear on the front and back of all
   sheets, and special markers %SHEET% and %SHEETS% will be replaced
   on each sheet.
 
-(insert image)
-
 - Import text from external files. Sometimes the spreadsheet felt a bit messy
   with long multi-like texts for cards, so now they can instead refer to an
-  external text-file.
+  external text-file. se
 
 - All dimensions input in the dialog now are given with any units instead of
   various hard-coded ones.
@@ -31,3 +27,9 @@
 - Registration marks can be expanded to also draw lines over the entire sheet
   instead of just being drawn around the edges. I actually do not think this is
   a good idea, but still. See [[Registration Marks]].
+
+- One-sided sheets option. Makes the back of each sheet appear on the same layer (and
+  in the same exported PDF and PNG for that layer). The back appear on the same distance
+  from the right edge of the sheet as the corresponding front is distanced from the
+  left edge (so typically keep anything double-sided on the left half of the page when
+  this is enabled).

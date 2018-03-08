@@ -21,12 +21,14 @@ of the id rectangle will be used for [[Bleed]] if the
 If *Bleed* is disabled then any parts outside of
 the rectangle will always be included, which
 might very likely overlap parts of other counters.
+(Bleed is only supported in version 2.1.)
 
 It is possible to position part of a template
 outside of its rectangle. They will end up outside
 of the counter in the generated sheet, and possibly
 end up behind other counters. In general this is
-probably not a good idea.
+probably not a good idea except when Bleed is
+enabled.
 
 Multiple templates can be combined into a single counter.
 See the [[Combining Templates]] page for details.

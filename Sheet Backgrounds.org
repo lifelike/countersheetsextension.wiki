@@ -1,3 +1,5 @@
+Only available in version 2.1.
+
 Contents can be added as backgrounds to each
 generated sheet.
 

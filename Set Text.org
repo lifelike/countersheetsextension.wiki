@@ -12,6 +12,7 @@ id.
 
 A very simple built-in wiki-like mark-up language can be used to insert
 \*bold\* or \/italics\/ text, using just that syntax.
+(Only available in version 2.1.)
 
 There are two types of text objects in Inkscape. Just clicking when using the
 text tool creates a single-line text object. Dragging with the text tool creates
@@ -31,6 +32,8 @@ If the image used is not square (ie 1:1 aspect ratio) they
 will be deformed. The extension will crash with a rather
 wordy error-message if there is an attempt to inline an
 image in any other place than in a single-line text.
+(Only available in version 2.1.)
+
 
 The contents of an external file can be read into a text object by putting
 *<<filename.txt* in a CSV cell, where filename.txt can be any filename.
@@ -41,5 +44,6 @@ or in one of the standard folders the extension searches for files
 (e.g. the user's home Document folder). If the file can not be found the
 extension aborts and prints an error message containing a list of
 all locations that were searched for the missing file.
+(Only available in version 2.1.)
 
 See also: [[Editing Counters]], [[Templates]], [[Wildcards]]

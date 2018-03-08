@@ -1,10 +1,9 @@
-There is no installer for the countersheetsextension. Two
-files must be manually copied.
+There is no installer for the countersheetsextension.
 
 Get the latest version (zip) here:
 [[https://github.com/lifelike/countersheetsextension/releases]]
 
-Version 2.0pre5 and later required Inkscape 0.92 to run. To run
+Version 2.0pre5 and later require Inkscape 0.92 to run. To run
 in older versions of Inkscape 2.0pre4 or older must be downloaded
 (but it is recommended to instead upgrade Inkscape and use the
 latest version of the extension).
@@ -26,3 +25,7 @@ running.
 Now *Create Countersheet* should appear in the
 *Boardgames* submenu of the *Extensions* menu
 in Inkscape.
+
+When you have made it that far you are ready
+to try to follow the instructions to make
+[[Your First Countersheet]] or [[Cards]].

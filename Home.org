@@ -23,7 +23,7 @@ by Tavmjong Bah that is [[http://tavmjong.free.fr/INKSCAPE/MANUAL/html/index.php
 - [[Double-Sided Counters]]
 - [[Registration Marks]]
 - [[cs_layout]]
-- [[Bleed]]
+- [[Bleed]] (2.1 only)
 
 ** Useful Features
 - [[Set Attribute]]
@@ -37,8 +37,8 @@ by Tavmjong Bah that is [[http://tavmjong.free.fr/INKSCAPE/MANUAL/html/index.php
 - [[PDF Export]]
 - [[PNG Export]]
 - [[Combining Templates]]
-- [[Sheet Backgrounds]]
-- [[Fill Repeat]]
+- [[Sheet Backgrounds (2.1 only)]]
+- [[Fill Repeat]] (2.1 only)
 
 ** Advanced Concepts
 - [[Log File]]
@@ -46,8 +46,8 @@ by Tavmjong Bah that is [[http://tavmjong.free.fr/INKSCAPE/MANUAL/html/index.php
 - [[Running from Command-Line]]
 
 Unless otherwise specified the information in this wiki
-applies to version 2.0 of the countersheetsextension.
+applies to version 2.1 of the countersheetsextension.
 
-Need more help? Search the boardgamegeek forums. :)
+Need more help? Search the boardgamegeek forums.
 
-[Changelogs]
+[[Changelogs]]
