@@ -38,9 +38,9 @@ use many other values like *xMinyMin*,
 *xMidyMin*, *xMaxyMax* etc. They decide
 how the image is aligned (or anchored)
 when it has not the same shape as
-the original image. There is a full
+the original image. There is a complete
 list and rather technical description
 of all of this here:
-https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/preserveAspectRatio
+[[https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/preserveAspectRatio]]
 
 See also: [[Set Image]]
