@@ -123,3 +123,5 @@ was accidentally broken.
 A single SVG can contain multiple templates to use for
 different counters. It is also possible to create counters
 by [[Combining Templates]].
+
+See also: [[Editing Counters]], [[Templates and Examples]]

@@ -16,6 +16,7 @@ by Tavmjong Bah that is [[http://tavmjong.free.fr/INKSCAPE/MANUAL/html/index.php
 - [[Install][Installation Instructions]]
 - [[Your First Countersheet]]
 - [[Cards]]
+- [[Templates and Examples]]
 
 ** Basic Concepts
 - [[Editing Counters]]
@@ -37,10 +38,11 @@ by Tavmjong Bah that is [[http://tavmjong.free.fr/INKSCAPE/MANUAL/html/index.php
 - [[PDF Export]]
 - [[PNG Export]]
 - [[Combining Templates]]
-- [[Sheet Backgrounds (2.1 only)]]
+- [[Sheet Backgrounds]] (2.1 only)
 - [[Fill Repeat]] (2.1 only)
 
 ** Advanced Concepts
+- [[Image Aspect Ratio]]
 - [[Log File]]
 - [[Scripting]]
 - [[Running from Command-Line]]

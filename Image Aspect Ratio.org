@@ -1,0 +1,46 @@
+Inkscape's default behavior is to stretch out
+any external image to fit the area it has
+been assigned. That is normally very useful.
+But when replacing images like the
+countersheetsextension does it can often
+be what is not expected. For instance
+if an external image is used to create
+a symbol on a counter and symbols of
+different sizes or shapes are substituted,
+with the default behavior the images have
+to be padded with different amounts of
+transparent pixels to avoid some of them
+being stretched (deformed).
+
+There is no built-in way in the Inscape
+user interface or the countersheetsextension
+to avoid this, however there is still
+a workaround. Find the template
+image element in
+the *XML Editor* (in the Edit Menu).
+If the image was added using Inkscape
+it should already have an
+attribute called *preserveAspectRatio*.
+Otherwise add one. Change the value to
+*xMidyMid slice* (and do not forget
+to click /Set/). That should be all
+that is needed. When generating a
+countersheet from that template the
+generated counters should now all
+have images that keep their aspect
+ratio from the files they are loaded
+from, rather than being stretched
+to have the same aspect ratio as the
+original template image.
+
+It is possible to instead of *xMidyMid*
+use many other values like *xMinyMin*,
+*xMidyMin*, *xMaxyMax* etc. They decide
+how the image is aligned (or anchored)
+when it has not the same shape as
+the original image. There is a full
+list and rather technical description
+of all of this here:
+https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/preserveAspectRatio
+
+See also: [[Set Image]]

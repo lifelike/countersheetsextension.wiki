@@ -1,0 +1,39 @@
+Included with the countersheetsextension
+is a *templates* folder containing
+default templates to quickly get started,
+for instance the file *prototype_cards.svg* containing
+many simple plain playing card templates. Look
+at the *csv* files with similar names in the same
+folder for examples how to use templates (for
+instance the file *prototype_cards_all.csv* can
+be used to generate many sheets of cards based
+on all the various templates in the *prototype_cards.svg*
+file).
+
+The *examples* subdirectory includes more technical
+examples that show off various features of the
+countersheetsextension, but that are less likely
+to be as immediately useful, but could be
+useful to understand more advanced concepts or
+as inspiration to create new templates.
+
+(Even more technical are files located in
+*svgtests/input*. They are probably only of
+interest to developers for testing and
+debugging.)
+
+Note that for all the included files almost all
+content in the SVG drawings are located outside
+of the page area. Opening them in a web browser
+or other normal SVG viewer will not show anything.
+Open the files in Inkscape instead to view
+or edit the templates. Some of the files also
+contains some more hints about how to use them
+(for instance *prototype_cards.svg* contains text
+written next to each template to say what id
+it has and many templates in the file have a
+longer text describing things about how to use that
+particular template).
+
+See also: [[Editing Counters]], [[Editing Templates]]
+
