@@ -45,9 +45,9 @@ will be set to different values on each
 counter.
 
 The first row after the header says that
-3 counters should be created with combat
-2 and move 4. The second row says to
-generate 2 counters with combat 1 and
+3 counters should be created with combat 
+5 and move 4. The second row says to
+generate 2 counters with combat 2 and
 move 3.
 
 Of course there is nothing special about
