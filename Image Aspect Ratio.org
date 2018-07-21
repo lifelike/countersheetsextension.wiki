@@ -15,7 +15,7 @@ being stretched (deformed).
 There is no built-in way in the Inscape
 user interface or the countersheetsextension
 to avoid this, however there is a
-SVG attribute called*preserveAspectRatio*
+SVG attribute called *preserveAspectRatio*
 that is supported by Inkscape. It can be
 set like any other SVG attribute using
 the countersheetsextension. See the included
@@ -46,11 +46,11 @@ list and rather technical description
 of all of this here:
 [[https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/preserveAspectRatio]]
 
-If some value (e.g. *xMidYMid) is always wanted it
+If some value (e.g. *xMidYMid*) is always wanted it
 can be easier to set it in the template rather than
 having to set it in the spreadsheet. Inkscape's
 XML editor can be used for this. Normally every image
-inserted in Inkscape already has the preserveAspectRatio attribute,
+inserted in Inkscape already has the *preserveAspectRatio* attribute,
 so you just have to find it and change it, and then it
 will be as expected when running the countersheetsextension
 as well.
