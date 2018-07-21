@@ -30,12 +30,12 @@ This is what all the allowed values looks like
 when trying to use an image file that is too
 narrow for the template:
 
-[https://raw.githubusercontent.com/lifelike/countersheetsextension/master/doc/aspect_ratio.png]
+[[https://raw.githubusercontent.com/lifelike/countersheetsextension/master/doc/aspect_ratio.png]]
 
 This is what it looks like with the same values
 when the image is instead too wide:
 
-[https://raw.githubusercontent.com/lifelike/countersheetsextension/master/doc/aspect_ratio_h.png]
+[[https://raw.githubusercontent.com/lifelike/countersheetsextension/master/doc/aspect_ratio_h.png]]
 
 The value *xMidYMid* will preserve the image's
 aspect ratio and insert it centered. That
