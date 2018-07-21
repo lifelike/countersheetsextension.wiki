@@ -14,33 +14,45 @@ being stretched (deformed).
 
 There is no built-in way in the Inscape
 user interface or the countersheetsextension
-to avoid this, however there is still
-a workaround. Find the template
-image element in
-the *XML Editor* (in the Edit Menu).
-If the image was added using Inkscape
-it should already have an
-attribute called *preserveAspectRatio*.
-Otherwise add one. Change the value to
-*xMidyMid slice* (and do not forget
-to click /Set/). That should be all
-that is needed. When generating a
-countersheet from that template the
-generated counters should now all
-have images that keep their aspect
-ratio from the files they are loaded
-from, rather than being stretched
-to have the same aspect ratio as the
-original template image.
+to avoid this, however there is a
+SVG attribute called*preserveAspectRatio*
+that is supported by Inkscape. It can be
+set like any other SVG attribute using
+the countersheetsextension. See the included
+example *aspect_ratio.svg* using one of the
+two example data files *aspect_ratio.csv*
+or *aspect_ratio_h.csv*. The two examples
+are to show the difference when the image
+is too wide or too narrow compared to
+the wanted shape on the counter.
 
-It is possible to instead of *xMidyMid*
-use many other values like *xMinyMin*,
-*xMidyMin*, *xMaxyMax* etc. They decide
-how the image is aligned (or anchored)
-when it has not the same shape as
-the original image. There is a complete
+This is what all the allowed values looks like
+when trying to use an image file that is too
+narrow for the template:
+
+[https://raw.githubusercontent.com/lifelike/countersheetsextension/master/doc/aspect_ratio.png]
+
+This is what it looks like with the same values
+when the image is instead too wide:
+
+[https://raw.githubusercontent.com/lifelike/countersheetsextension/master/doc/aspect_ratio_h.png]
+
+The value *xMidYMid* will preserve the image's
+aspect ratio and insert it centered. That
+is probably the expected behavior
+that will work well for most situations.
+There is a complete
 list and rather technical description
 of all of this here:
 [[https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/preserveAspectRatio]]
+
+If some value (e.g. *xMidYMid) is always wanted it
+can be easier to set it in the template rather than
+having to set it in the spreadsheet. Inkscape's
+XML editor can be used for this. Normally every image
+inserted in Inkscape already has the preserveAspectRatio attribute,
+so you just have to find it and change it, and then it
+will be as expected when running the countersheetsextension
+as well.
 
 See also: [[Set Image]]
