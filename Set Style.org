@@ -52,10 +52,13 @@ See
 for instance the documentation at
 http://tavmjong.free.fr/INKSCAPE/MANUAL/html/Attributes-Fill-Stroke.html#Attributes-CustomSwatches
 
-
+Inkscape internally supports a number of standard colors.
+See the [[SVG Color Names]] page for a table showing what
+is already available. No need to define your own if
+something you like is already in that list.
 
 There is also special syntax available to [[copy%20the%20style][Copy Style]]
 from another given object in the SVG described
 [[on%20its%20own%20page][Copy Style]].
 
-See also: [[Set Attribute]], [[Copy Style]], [[Templates]], [[Wildcards]]
+See also: [[Set Attribute]], [[Copy Style]], [[Templates]], [[Wildcards]], [[SVG Color Names]]
