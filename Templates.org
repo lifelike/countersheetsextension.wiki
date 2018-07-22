@@ -36,4 +36,15 @@ See the [[Combining Templates]] page for details.
 Templates can be used excluding its id rectangle, for
 cases when no visible rectangle is wanted (eg non-rectangular counters).
 
+Even if every template must have a id rectangle, that
+rectangle is not always wanted in the created sheets.
+To not include the rectangle just put a *@* before
+the template id in the CSV (*@id* instead of just *id*).
+It is also possible of course to use a fully transparent
+rectangle, but that makes it more difficult to work
+with. For instance you can use a transparent rectangle
+with very strong colored stroke to make the bleed border
+very obvious in the template, but then use *@* to not
+see that rectangle in the generated sheet.
+
 See also: [[Editing Templates]], [[Bleed]]
