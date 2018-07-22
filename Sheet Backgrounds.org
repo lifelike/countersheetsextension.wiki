@@ -28,3 +28,14 @@ and then the expected text showing the number of each
 generated sheet will appear. Also useful for adding your
 Copyright text to all sheets, and any decorations or background
 colors that should be all over every sheet.
+
+Below is a small example of what sheets with backgrounds copied to them can look
+like (from *examples/backgrounds.svg* and *examples/backgrounds.csv*).
+
+[[https://raw.githubusercontent.com/lifelike/countersheetsextension/master/doc/backgrounds_1.png]]
+
+[[https://raw.githubusercontent.com/lifelike/countersheetsextension/master/doc/backgrounds_1_back.png]]
+
+[[https://raw.githubusercontent.com/lifelike/countersheetsextension/master/doc/backgrounds_2.png]]
+
+[[https://raw.githubusercontent.com/lifelike/countersheetsextension/master/doc/backgrounds_2_back.png]]

@@ -1,8 +1,6 @@
-** 2.1
+** 2.1 (2018-07-22)
 - [[Bleed]]. There is an option to enable it. Requires a change to templates to add
   what to show in the bleed area.
-
-- Simple text styling. \*bold\* and \/italics\/ in text, just like that.
 
 - Inline images in text: {imagename.png}. Only works in single-line text (not multi-line
   flowing text that you create by dragging a box with the text-tool).
@@ -12,12 +10,11 @@
   sheets, and special markers %SHEET% and %SHEETS% will be replaced
   on each sheet.
 
+- Simple text styling. \*bold\* and \/italics\/ in text, just like that.
+
 - Import text from external files. Sometimes the spreadsheet felt a bit messy
   with long multi-like texts for cards, so now they can instead refer to an
-  external text-file. se
-
-- All dimensions input in the dialog now are given with any units instead of
-  various hard-coded ones.
+  external text-file. See [[Set Text]].
 
 - Registration marks have been expanded with lines drawn parallel to the
   edges of each block of generated counters, on both back and front
@@ -32,4 +29,11 @@
   in the same exported PDF and PNG for that layer). The back appear on the same distance
   from the right edge of the sheet as the corresponding front is distanced from the
   left edge (so typically keep anything double-sided on the left half of the page when
-  this is enabled).
+  this is enabled). This is a style used for many print'n'play and magazine games that
+  want to keep all game tokens on a single sheet even if they are to be mounted
+  doule-sided.
+
+- All dimensions input in the dialog now are given with any units (like mm or
+  in) instead of being hard-coded.
+
+- Many bug-fixes, new test-cases, improved documentation.
