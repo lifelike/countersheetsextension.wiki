@@ -17,8 +17,11 @@ A very simple built-in wiki-like mark-up language can be used to insert
 New in version 2.2: It is possible to set the bold and
 italics styles, even to not be bold or italics.
 The first text marked as bold in any text element will
-get an id *something-cs-b-1*, where *something* is the
-id of the text element. To add extra style (or even
+get an id *something-NNN-cs-b-1*, where *something* is the
+id of the text element.
+NNN is just a number, needed to make each id unique,
+and can change at any time, so use a [[Wildcard]] to match it (i.e. *).
+To add extra style (or even
 remove the default bold style) on that part of the text
 the usual [[Set Style]] can be applied. Use wildcards in
 the CSV to modify the style of all bold text.
@@ -47,13 +50,15 @@ image in any other place than in a single-line text.
 
 New in version 2.2:
 Same as with bold and italic text (see above)
-each inserted image now has a predictable id, e.g. *something-cs-image-1*
+each inserted image now has a predictable id, e.g. *something-NNN-cs-image-1*
 (same format as for text, but use *-image-* before the number instead
-of *-b-* or *-i-*).
+of *-b-* or *-i-*). NNN is just a number, needed to make each id unique,
+and can change at any time, so use a [[Wildcard]] to match it (i.e. *).
 This can unfortunately not be used to directly set the style of
 the image itself. It can be used to tweak the position and size of
 the text placeholder that is used internally to position each
-image. (Untested.)
+image. (Untested.) The idea is to add some better way to control
+inline image style in some future version.
 
 New in version 2.1:
 The contents of an external file can be read into a text object by putting
