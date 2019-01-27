@@ -1,5 +1,7 @@
 Available since version 2.1.
 
+[[https://raw.githubusercontent.com/lifelike/countersheetsextension/master/doc/cards_bleed_4x2.png]]
+
 Bleed is extra color added around the edges of counters
 to make sure that the white paper is not visible where
 there is the slightest mistake when cutting or punching
@@ -63,4 +65,4 @@ bleed are kept or not, whereas in practice you want the
 bleed to blend in with the other parts of the counter and
 not stand out like that).
 
-See also: [[Templates]], [[Editing Templates]]
+See also: [[Templates]], [[Editing Templates]] [[Spacing]]
