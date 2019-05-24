@@ -36,7 +36,7 @@ big enough to fit a single counter. That way every individual
 counter can be precisely positioned on the page. This is only
 likely to be useful for very specific uses though. See for
 instance the included example in *dicefold.svg* that generates
-a toy foldable dice with 6 sides, each side being genrated as
+a toy foldable dice with 6 sides, each side being generated as
 a counter.
 
 Make sure each rectangle is large enough to fit at least one
