@@ -7,7 +7,7 @@ know that this is possible.
 The file that is needed to run the extension is
 *countersheet.py* (the inx-file is needed by Inkscape,
 but not for running the extension stand-alone). Also
-a python (2.x) interpretera and Inkscape (the inkscape
+a python (2.x) interpreter and Inkscape (the inkscape
 or inkscape.exe binary) must be in the PATH.
 
 The script also depends on a few of the python modules
