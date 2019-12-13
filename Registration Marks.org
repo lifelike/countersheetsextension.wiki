@@ -35,10 +35,12 @@ of registration marks being visible when cutting out
 double-sided components that have been glued together.
 
 Example output with registration marks on front only:
+
 [[https://raw.githubusercontent.com/lifelike/countersheetsextension/master/doc/counters-2sides.csv-counters.svg.png]]
 [[https://raw.githubusercontent.com/lifelike/countersheetsextension/master/doc/counters-2sides.csv-counters.svg_back.png]]
 
 Example output with registration marks on both sides:
+
 [[https://raw.githubusercontent.com/lifelike/countersheetsextension/master/doc/counters-2sides.csv-counters.svg.png]]
 [[https://raw.githubusercontent.com/lifelike/countersheetsextension/master/doc/counters-2sides.csv-counters.svgD_true_back.png]]
 
