@@ -75,3 +75,8 @@ precise cutting of the sheets to not leave remains
 of the lines visible. For cutting sheets using
 scissors it has its merits though and there might
 be other special cases when it can be useful.)
+
+Example output with full registration marks:
+
+[[https://raw.githubusercontent.com/lifelike/countersheetsextension/master/doc/counters-2sides.csv-counters.svgR_true.png]]
+[[https://raw.githubusercontent.com/lifelike/countersheetsextension/master/doc/counters-2sides.csv-counters.svg_back.png]]
