@@ -19,9 +19,28 @@ screen pixels). The default length is /10pt/.
 Other units that could be useful to use
 would for instance include /mm/ or /in/.
 
-Registration marks are only generated on the
+Registration marks are by default only generated on the
 front of sheets and appear as dashed lines outside
 of the edges of each generated block of counters.
+To also add registration marks to the backside of
+countersheets enable the *Registration Marks Both Sides*
+option.
+
+Registration marks on the back can be useful for cutting
+out the front and backside counters separately and then
+using them together, for instance when printing prototype
+cards to place in card sleeves together. Do not enable
+them unless they are really required, to avoid small parts
+of registration marks being visible when cutting out
+double-sided components that have been glued together.
+
+Example output with registration marks on front only:
+[[https://raw.githubusercontent.com/lifelike/countersheetsextension/master/doc/counters-2sides.csv-counters.svg.png]]
+[[https://raw.githubusercontent.com/lifelike/countersheetsextension/master/doc/counters-2sides.csv-counters.svg_back.png]]
+
+Example output with registration marks on both sides:
+[[https://raw.githubusercontent.com/lifelike/countersheetsextension/master/doc/counters-2sides.csv-counters.svg.png]]
+[[https://raw.githubusercontent.com/lifelike/countersheetsextension/master/doc/counters-2sides.csv-counters.svgD_true_back.png]]
 
 When using a [[cs_layout]] layer to control
 where to put counters the marks will be added around
