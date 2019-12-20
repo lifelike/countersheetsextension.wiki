@@ -74,20 +74,20 @@ a small part of the center of the counter. The *image_counters_csv* use
 *imageunit-small* combined with the basic *unit-t2* template for simple
 wargame counters showing a unit icon with some values below.
 
-https://raw.githubusercontent.com/lifelike/countersheetsextension/blob/master/doc/image_counters.png
+[[https://raw.githubusercontent.com/lifelike/countersheetsextension/blob/master/doc/image_counters.png]]
 
 If a traditional wargame NATO-style symbol is to be used instead many
 have been included in *counters.svg* as templates.
 
-https://raw.githubusercontent.com/lifelike/countersheetsextension/blob/master/doc/counters_symbols-1.png
+[[https://raw.githubusercontent.com/lifelike/countersheetsextension/blob/master/doc/counters_symbols-1.png]]
 
-https://raw.githubusercontent.com/lifelike/countersheetsextension/blob/master/doc/counters_symbols-2.png
+[[https://raw.githubusercontent.com/lifelike/countersheetsextension/blob/master/doc/counters_symbols-2.png]]
 
 The file *nato_counteres_2_sides* shows how NATO symbols can be used with
 the simple basic *unit* template for some very typical two-sided wargame counters.
 
 The following standard unit size symbols are included:
-https://raw.githubusercontent.com/lifelike/countersheetsextension/blob/master/doc/counters_size_list.png
+[[https://raw.githubusercontent.com/lifelike/countersheetsextension/blob/master/doc/counters_size_list.png]]
 
 It is of course possible to edit the symbols, size symbols, or/and combine
 them with background images from the *imageunit* template.
