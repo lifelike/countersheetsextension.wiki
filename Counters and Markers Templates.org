@@ -50,7 +50,7 @@ have been included to make it easier and faster to create many
 common types of wargame counters. Unit counters are most likely
 built up by [[Combining Templates]].
 
-https://raw.githubusercontent.com/lifelike/countersheetsextension/blob/master/doc/nato_countersheet.png
+[[https://raw.githubusercontent.com/lifelike/countersheetsextension/blob/master/doc/nato_countersheet.png]]
 
 There are 7 included basic unit templates, found in *counters.svg* below the
 text that says "BASIC UNIT TEMPLATES". For a wargame counter you probably want
