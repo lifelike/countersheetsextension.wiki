@@ -10,12 +10,21 @@ be used to generate many sheets of cards based
 on all the various templates in the *prototype_cards.svg*
 file).
 
+- [[Cards Templates]]
+- [[Counters and Markers Templates]]
+- [[Dice Labels Templates]]
+- [[Standees Templates]]
+
 The *examples* subdirectory includes more technical
 examples that show off various features of the
 countersheetsextension, but that are less likely
 to be as immediately useful, but could be
 useful to understand more advanced concepts or
 as inspiration to create new templates.
+
+- [[Cards Example]]
+- [[Faces Example]]
+- [[Folded Paper Dice Example]]
 
 (Even more technical are files located in
 *svgtests/input*. They are probably only of
