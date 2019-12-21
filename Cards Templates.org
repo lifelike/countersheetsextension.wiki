@@ -1,3 +1,9 @@
+/The instructions for how to use these templates assume/
+/some familiarity with how the countersheetsextension/
+/and Inkscape works. See [[Cards]], [[Your First Countersheet]] and/
+/[[Editing Counters]] before diving in to/
+/use these templates./
+
 The file *prototype_cards.svg* contains 13 simple card templates that can be
 used for quick prototypes. There is a data file **prototype_cards_all.csv** that
 can be used to get example cards using all template. There is a text

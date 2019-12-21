@@ -10,6 +10,12 @@ be used to generate many sheets of cards based
 on all the various templates in the *prototype_cards.svg*
 file).
 
+It is a good idea to understand the basics of Inkscape
+and the countersheetsextension before using the
+templates. The instructions assume the reader
+already understands the basics of how to put
+data in a spreadsheet and run the extension.
+
 - [[Cards Templates]]
 - [[Counters and Markers Templates]]
 - [[Dice Labels Templates]]

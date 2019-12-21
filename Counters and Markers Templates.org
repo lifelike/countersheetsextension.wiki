@@ -1,3 +1,9 @@
+/The instructions for how to use these templates assume/
+/some familiarity with how the countersheetsextension/
+/and Inkscape works. See [[Your First Countersheet]] and/
+/[[Editing Counters]] before diving in to/
+/use these templates./
+
 In the template file *counters.svg* is a mix of different
 common layouts for cardboard counters (or chits or markers).
 There are some parts that are most likely only useful for
