@@ -5,7 +5,7 @@
 /use these templates./
 
 The file *prototype_cards.svg* contains 13 simple card templates that can be
-used for quick prototypes. There is a data file **prototype_cards_all.csv** that
+used for quick prototypes. There is a data file *prototype_cards_all.csv* that
 can be used to get example cards using all template. There is a text
 below each card template in the SVG describing how it is used and what the
 id for each interesting element in that template is.
