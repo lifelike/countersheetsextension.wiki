@@ -29,9 +29,9 @@ For instance if an image (using the Image Properties
 dialog in Inkscape) is given the filename *symbol-%name%.png*
 then values in the /name/ column will be used to
 construct filenames with that pattern. A counter
-that has *inf* in that column for instance will get
+that has *info* in that column for instance will get
 the image with filename *symbol-info.png*. Unless you happen
-to have a file namned literally *symbol-%name%.png*
+to have a file named literally *symbol-%name%.png*
 the template will contain a broken image, but this
 is nothing to worry about as long as the generated
 countersheet looks ok.
