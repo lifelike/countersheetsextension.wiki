@@ -12,7 +12,7 @@ id.
 
 New in version 2.1:
 A very simple built-in wiki-like mark-up language can be used to insert
-\*bold\* or \/italics\/ text, using just that syntax.
+*bold* or /italics/ text, using just that syntax.
 
 New in version 2.2: It is possible to set the bold and
 italics styles, even to not be bold or italics.
