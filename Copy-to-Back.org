@@ -17,6 +17,7 @@ Alternatively, if you want a different template as the back,
 you use the + sign in a column header after BACK 
 appears. In the + column
 the rows can specify a template for each counter. This is
-using the [[Combining Templates]] method.
+using the [[Combining Templates]] method, but specifically
+for the back.
 
 See also: [[BACK]], [[Double-Sided Counters]]
