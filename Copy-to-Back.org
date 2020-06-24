@@ -14,10 +14,8 @@ the copy-to-back > sign must be appended to that
 template.
 
 Alternatively, if you want a different template as the back,
-you use the + sign in the header for some column after BACK 
-appears. The + sign can be followed by a template name 
-(like "+back_template"), then each row will indicate if this back is used
-with a y or x in that column. Alternatively with only the + in the column header
+you use the + sign in a column header after BACK 
+appears. In the + column
 the rows can specify a template for each counter.
 
 See also: [[BACK]], [[Double-Sided Counters]]
