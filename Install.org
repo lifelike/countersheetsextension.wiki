@@ -1,17 +1,13 @@
 There is no installer for the countersheetsextension.
 
-Get the latest version (zip) here:
+Get the latest development version for Inkscape 1.0 here:
 https://github.com/lifelike/countersheetsextension/archive/master.zip
 
 
-Old releases are here:
+If you are using an older
+version of Inkscape, get one of the older versions of this
+extension instead:
 [[https://github.com/lifelike/countersheetsextension/releases]]
-
-
-
-You need Inkscape 1.0 or later installed. If you are using an older
-version of Inkscape get one of the older versions of this
-extension instead (like [[https://github.com/lifelike/countersheetsextension/releases/tag/2.2hex1][this one]]) or upgrade Inkscape.
 
 Unzip it somewhere. The zip contains examples that are
 used in various guides on this wiki, so it is good to keep the
