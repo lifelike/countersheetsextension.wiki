@@ -1,3 +1,10 @@
+** 3.0 (TBD)
+- Support Inkscape 1.0 and later (drops support for older Inkscape versions).
+- Real file dialog for finding data file to use (thanks to Inkscape 1.0).
+- TBD
+** 2.2hex1 (2020-02-23)
+- Adds hex tile templates.
+** 2.2 (2020-01-10)
 ** 2.1 (2018-07-22)
 - [[Bleed]]. There is an option to enable it. Requires a change to templates to add
   what to show in the bleed area.

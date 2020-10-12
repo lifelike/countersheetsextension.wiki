@@ -3,10 +3,9 @@ There is no installer for the countersheetsextension.
 Get the latest version (zip) here:
 [[https://github.com/lifelike/countersheetsextension/releases]]
 
-Version 2.0pre5 and later require Inkscape 0.92 to run. To run
-in older versions of Inkscape 2.0pre4 or older must be downloaded
-(but it is recommended to instead upgrade Inkscape and use the
-latest version of the extension).
+You need Inkscape 1.0 or later installed. If you are using an older
+version of Inkscape get one of the older versions of this
+extension instead (like [[https://github.com/lifelike/countersheetsextension/releases/tag/2.2hex1][this one]]) or upgrade Inkscape.
 
 Unzip it somewhere. The zip contains examples that are
 used in various guides on this wiki, so it is good to keep the
@@ -18,6 +17,7 @@ location can be found by searching locally for *inkex.py*.
 Where that file is, that is where the two files
 from the extension should go. On Windows this might
 be something like *C:\Program Files\Inkscape\share\extensions*.
+In OSX or Linux you can put extensions in *~/.config/inkscape/extensions/*.
 
 Then start Inkscape, or restart it if it was already
 running.
