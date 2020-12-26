@@ -1,10 +1,36 @@
 ** 3.0 (TBD)
-- Support Inkscape 1.0 and later (drops support for older Inkscape versions).
-- Real file dialog for finding data file to use (thanks to Inkscape 1.0).
-- TBD
+- Support Inkscape 1.0 and later (drops support for older Inkscape versions)
+  (thanks to Jamis Buck and others).
+
+- Proper file dialog for selecting data file to use (thanks to Inkscape 1.0).
+  Having to manually type the full name of the file to use was always
+  a major hurdle for new users, and annoying for all users.
+
+- Folding line in the middle setting (when printing both sides side-by-side)
+  (thanks to Leszek Cimała).
+
+- Registration Mark Distance setting (thanks to Leszek Cimała).
+
+- Minor additions to included counter templates.
+
+- Only One of Each option (only include one counter from each data row, ignoring
+  number in first cell). This can be used to get a quicker/smaller overview of all the
+  different counters in a project without repetitions).
+
+- Files beginning with UTF-8 BOM character (that should not exist) no longer
+  crashes the extension.
 ** 2.2hex1 (2020-02-23)
 - Adds hex tile templates.
 ** 2.2 (2020-01-10)
+- Split up options in multiple tabs as the list was growing much too long
+
+- Option to include registration marks on both fronts and backs of each sheet
+
+- Spacing setting that can add bleed between counters.
+
+- Optional offset for back layer
+
+- Several bug-fixes for supporting non-ASCII characters etc.
 ** 2.1 (2018-07-22)
 - [[Bleed]]. There is an option to enable it. Requires a change to templates to add
   what to show in the bleed area.
