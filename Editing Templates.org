@@ -13,7 +13,7 @@ been generated just remove those
 layers. Familiarity with Inkscape is assumed
 as in the other tutorials, in particular some
 basic understanding of groups
-(see for instance the [[https://inkscape.org/en/doc/basic/tutorial-basic.html][Official Inkscape Basic Tutorial]]).
+(see for instance the [[https://inkscape.org/doc/tutorials/basic/tutorial-basic.html][Official Inkscape Basic Tutorial]]).
 
 A good idea is to copy *counters.svg* and *counters.csv* and work with copies,
 so that the original files still remain to be used with other tutorials later.
