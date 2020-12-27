@@ -19,6 +19,14 @@ screen pixels). The default length is /10pt/.
 Other units that could be useful to use
 would for instance include /mm/ or /in/.
 
+To put move the registration marks away from
+the counters, making it less likely that
+small parts of the marks are visible after cutting
+out the counters, the setting *Registration Marks Distance*
+can be set. It is set to a distance with unit as
+described in the previous paragraph for
+Registration Marks Length.
+
 Registration marks are by default only generated on the
 front of sheets and appear as dashed lines outside
 of the edges of each generated block of counters.

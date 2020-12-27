@@ -19,3 +19,13 @@ parts of the sheet with some extra markers that it is not
 so important how many there are, rather than leaving
 unused empty space at the end of the current row or
 box or sheet.
+
+The *Only One of Each* option was added in
+version 3.0. When it is enabled the
+extension behaves as if there was a 1 in
+the first column for every row, and there
+is no repetition at all. This can be very
+useful while working on a countersheet
+to get a quick overview of all the counters
+that exists without extra copies of each.
+

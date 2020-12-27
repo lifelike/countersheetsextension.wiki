@@ -19,6 +19,10 @@
 
 - Files beginning with UTF-8 BOM character (that should not exist) no longer
   crashes the extension.
+
+- Default layout (when there is no cs_layout layer) with One-Sided Sheets
+  enabled (i.e. front and back side-by-side) now correctly fills out only left
+  half of the page.
 ** 2.2hex1 (2020-02-23)
 - Adds hex tile templates.
 ** 2.2 (2020-01-10)

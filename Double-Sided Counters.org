@@ -72,7 +72,6 @@ row of counters and *Generate Countersheet* again.
 in that row, so if you are still on an older version type in that
 instead.)
 
-
 Still no counters. That is because we have not said anything about what
 counter to use for the back of each counter. Counters can have sides
 that look very different from each other, so there is no assumption
@@ -123,3 +122,5 @@ tl;dr:
 1. The header needs a BACK and each row below a y/yes/x (in the same column).
 2. Append a > to each cell that should be copied over to the back, including the template name.
 3. Add columns to the right of BACK for things that are specific to back of counters.
+
+See also: [[Editing Counters]], [[Templates and Examples]], [[Side-By-Side Folding Layout]]
