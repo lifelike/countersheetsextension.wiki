@@ -20,7 +20,7 @@ The first text marked as bold in any text element will
 get an id *something-NNN-cs-b-1*, where *something* is the
 id of the text element.
 NNN is just a number, needed to make each id unique,
-and can change at any time, so use a [[Wildcard]] to match it (i.e. *).
+and can change at any time, so use a [[Wildcards]] to match it (i.e. *).
 To add extra style (or even
 remove the default bold style) on that part of the text
 the usual [[Set Style]] can be applied. Use wildcards in
