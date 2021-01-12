@@ -11,6 +11,11 @@
 
 - Registration Mark Distance setting (thanks to Leszek Cimała).
 
+- Text with newlines and inline images now work on all text (thanks again to Leszek Cimała).
+
+- Suffix setting to switch between different layouts and styles, also used to name output layers and files (Leszek Cimała)
+
+
 - Minor additions to included counter templates.
 
 - Only One of Each option (only include one counter from each data row, ignoring
