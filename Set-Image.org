@@ -14,6 +14,11 @@ the name of a file. The full name of the file must
 be given including its extension (eg *mypicture.png*, not
 just *mypicture*).
 
+*Version 3.0*: When setting images you must also set the
+*Image Path* setting when running the extension to the folder
+your images are in, or Inkscape will not find them (unless
+you use full absolute paths to all image files).
+
 For Inkscape (or any other SVG application that will
 be used to open the generated countersheet) to find
 the images they need to be in the same folder as
