@@ -1,4 +1,4 @@
-** 3.0 (TBD)
+** 3.0 (2021-02-05)
 - Support Inkscape 1.0 and later (drops support for older Inkscape versions)
   (thanks to Jamis Buck and others).
 
