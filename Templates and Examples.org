@@ -21,22 +21,6 @@ data in a spreadsheet and run the extension.
 - [[Dice Labels Templates]]
 - [[Standees Templates]]
 
-The *examples* subdirectory includes more technical
-examples that show off various features of the
-countersheetsextension, but that are less likely
-to be as immediately useful, but could be
-useful to understand more advanced concepts or
-as inspiration to create new templates.
-
-- [[Cards Example]]
-- [[Faces Example]]
-- [[Folded Paper Dice Example]]
-
-(Even more technical are files located in
-*svgtests/input*. They are probably only of
-interest to developers for testing and
-debugging.)
-
 Note that for all the included files almost all
 content in the SVG drawings are located outside
 of the page area. Opening them in a web browser

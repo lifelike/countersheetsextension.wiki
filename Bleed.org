@@ -57,12 +57,4 @@ that will be kept is the same size as the counter itself
 in any direction, but that should be far more than is
 ever needed.
 
-There is a *bleed.svg* (and *bleed.csv*) example in the
-/examples/ folder that demonstrates the bleed feature, although
-the colors used in the example are deliberately not very
-good (they are chosen to make it obvious what parts of the
-bleed are kept or not, whereas in practice you want the
-bleed to blend in with the other parts of the counter and
-not stand out like that).
-
 See also: [[Templates]], [[Editing Templates]] [[Spacing]]

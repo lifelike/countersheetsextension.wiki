@@ -30,7 +30,7 @@ Copyright text to all sheets, and any decorations or background
 colors that should be all over every sheet.
 
 Below is a small example of what sheets with backgrounds copied to them can look
-like (from *examples/backgrounds.svg* and *examples/backgrounds.csv*).
+like (from *svgtests/input/backgrounds.svg* and *svgtests/input/backgrounds.csv*).
 
 [[https://raw.githubusercontent.com/lifelike/countersheetsextension/master/doc/backgrounds_1.png]]
 

@@ -3,7 +3,7 @@ assumed to be already [[Install][Installed]]) using one of the
 small included examples.
 
 Begin by opening the *counters.svg* file in the
-*examples* folder. It's whereever the downloaded
+*templates* folder. It's whereever the downloaded
 zip was unzipped.
 
 Now run the extension in the *Extensions*
@@ -24,15 +24,15 @@ modified from data in the CSV file.
 A CSV file is a plain text file of _Comma Separated Values_ that can be exported
 from most or all spreadsheet applications or plain text editors.
 For the purpose of this tutorial though
-the file *counters.csv* to use already exists right there in the
+the file *nato_counters.csv* to use already exists right there in the
 same folder with *counters.svg*. See?
 
 To run the extension the full (_absolute_) filename
 of the data file is needed in the dialog text entry field. For instance
 on my computer for my file I need to type in
-*/home/pelle/Documents/countersheetsextension-2.0pre4/examples\counters.csv*.
+*/home/pelle/Documents/countersheetsextension-2.0pre4/templates\nato_counters.csv*.
 On a Windows machine the name will probably begin with *C:*
-like *C:\Users\pelle\src\countersheetsextension-2.0pre4\examples\counters.csv*
+like *C:\Users\pelle\src\countersheetsextension-3.0.1\templates\nato_counters.csv*
 (you can find out by looking up the file in the Windows Explorer and right-clicking
 to get to its Properties where the Location of the file can be copied, and then
 just add the filename to the location).

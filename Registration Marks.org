@@ -70,10 +70,7 @@ object with id *cs_regstyle* anywhere in the drawing
 before generating the countersheet. The style of
 that object will be copied verbatim into the style
 attribute of every generated registration mark
-line. See for example *examples/faces_multiselect.svg*
-that has a *cs_regstyle* line that is orange with
-a dashed line that is used instead of the default
-solid grey lines when a countersheet is generated.
+line.
 
 Enabling the *Full Registration Marks* option causes
 registration marks to go all the way across blocks
