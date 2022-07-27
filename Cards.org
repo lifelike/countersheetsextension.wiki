@@ -3,10 +3,13 @@ is just a big flat counter. There is nothing special about
 making sheets of cards compared to sheets of counters,
 so try the [[Your First Countersheet]] tutorial to get started.
 
+
 There is an example template file *prototype_cards.svg*
 with a corresponding *prototype_cards_all.csv*
-data file included that can be used instead of the files named in that tutorial
-to see output of cards instead of counters.
 
 Any other tutorial, even if talking about counters, will also apply
 just as much to making cards (or tiles or anything else).
+
+
+For empty card templates see *templates/cards_bleed_3x3.svg*,
+*templates/cards_bleed_4x2.svg*, *templates/empty_poker_cards_3x3.svg*.

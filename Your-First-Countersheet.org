@@ -27,7 +27,7 @@ For the purpose of this tutorial though
 the file *nato_counters.csv* to use already exists right there in the
 same folder with *counters.svg*. See?
 
-To run the extension the full (_absolute_) filename
+*Version 2.x:* To run the extension the full (_absolute_) filename
 of the data file is needed in the dialog text entry field. For instance
 on my computer for my file I need to type in
 */home/pelle/Documents/countersheetsextension-2.0pre4/templates\nato_counters.csv*.
@@ -37,15 +37,21 @@ like *C:\Users\pelle\src\countersheetsextension-3.0.1\templates\nato_counters.cs
 to get to its Properties where the Location of the file can be copied, and then
 just add the filename to the location).
 
+*Version 3.0:* Click the icon next to the data file filename
+to get a standard file dialog to pick a file (i.e. *counters.csv*). There is no longer a need to figure
+out what the absolute filename is like in old versions of the extension.
+
 The other values are less important. They can be left set to
-their default values for now.
+their default values for now. The *Image Path* setting must be set when using
+a template with images, but is not needed for this example.
 
 Then click OK to generate the counters!
 
 If the file can not be found the extension will fail, but also
 show an error message describing where it searched. It will look
 in some default paths. This can help in figuring out how
-to get the full path correct.
+to get the full path correct. (In version 3.0 this should no
+longer be a problem.)
 
 Once the extension runs without errors it should produce a row of very plain
 counters on the page. Not very exciting, but it confirms that everything is

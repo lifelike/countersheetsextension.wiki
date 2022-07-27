@@ -47,7 +47,7 @@ an image *m-it-downup-i1* and texts *m-it-downup-t1* and
 in Inkscape and select Object Properties to check what the
 id of each part is if unsure.
 
-https://raw.githubusercontent.com/lifelike/countersheetsextension/master/doc/markers_list.png
+[[https://raw.githubusercontent.com/lifelike/countersheetsextension/master/doc/markers_list.png]]
 
 * Units
 There is no rule against using the markers as units in for instance

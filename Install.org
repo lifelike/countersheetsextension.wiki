@@ -5,7 +5,7 @@ Get the latest development version for Inkscape 1.0 here:
 
 If you are using an older
 version of Inkscape, get one of the older versions of this
-extension instead:
+extension (2.x) instead:
 [[https://github.com/lifelike/countersheetsextension/releases]]
 
 Unzip it somewhere. The zip contains examples that are
