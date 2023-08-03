@@ -1,6 +1,6 @@
 There is no installer for the countersheetsextension.
 
-Get the latest development version for Inkscape 1.0 here:
+Get the latest development version for Inkscape 1.1.1 here:
 [[https://github.com/lifelike/countersheetsextension/archive/master.zip]]
 
 If you are using an older
