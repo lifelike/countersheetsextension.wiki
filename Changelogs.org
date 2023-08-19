@@ -1,5 +1,5 @@
-** 3.1 (2023-08-10)
-- Support Inkscape 1.3 (thanks to fix by Vince Rhee). Inkscape 1.1.1
+** 3.1 (2023-08-19)
+- Support Inkscape 1.3 (fix by Vince Rhee). Inkscape 1.1.1
   is still listed as the officially supported version, but hopefully
   1.2 and 1.3 will also work now.
 
@@ -8,7 +8,6 @@
 - Fix errors with file:// and data: image urls (by Leszek Cimała).
 
 - New options for position and size of inlined images.
-
 ** 3.0 (2021-02-05)
 - Support Inkscape 1.0 and later (drops support for older Inkscape versions)
   (thanks to Jamis Buck and others).
