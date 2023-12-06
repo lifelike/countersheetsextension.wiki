@@ -17,7 +17,7 @@ to the Inkscape extensions folder. The correct
 location can be found by searching locally for *inkex.py*.
 Where that file is, that is where the two files
 from the extension should go. On Windows this might
-be something like *C:\Program Files\Inkscape\share\extensions*.
+be something like *C:\Program Files\Inkscape\share\inkscape\extensions*.
 In OSX or Linux you can put extensions in *~/.config/inkscape/extensions/*.
 
 Then start Inkscape, or restart it if it was already
