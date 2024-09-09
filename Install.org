@@ -20,6 +20,8 @@ from the extension should go. On Windows this might
 be something like *C:\Program Files\Inkscape\share\inkscape\extensions*.
 In OSX or Linux you can put extensions in *~/.config/inkscape/extensions/*.
 
+Version 1.3.2 in OSX: =~/Library/Application Support/org.inkscape.Inkscape/config/inkscape/extensions/=
+
 Then start Inkscape, or restart it if it was already
 running.
 
